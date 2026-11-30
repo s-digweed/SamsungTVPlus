@@ -1,8 +1,8 @@
-Samsung TV Plus VPN-free swaps (2026-11-30 22:30 UTC)
-Channels: 2668   geo-blocked (per geo_census.tsv): 938   swapped to a VPN-free copy: 308   still need VPN: 630 (147 of them kept at Samsung quality instead of a softer copy)
-By source: Plex 264, Roku 44
+Samsung TV Plus VPN-free swaps (2026-11-30 23:00 UTC)
+Channels: 2668   geo-blocked (per geo_census.tsv): 938   swapped to a VPN-free copy: 304   still need VPN: 634 (148 of them kept at Samsung quality instead of a softer copy)
+By source: Plex 260, Roku 44
 
-[United States]  swapped 158/452
+[United States]  swapped 157/452
   + 21 Jump Street  (Plex 1080p)
   + 4UV  (Plex 1080p)
   + 50 Cent Action  (Plex 1080p)
@@ -65,7 +65,6 @@ By source: Plex 264, Roku 44
   + HerSphere by Lionsgate  (Plex 1080p)
   + Homeful  (Plex 1080p)
   + Horror by ALTER  (Plex 1080p)
-  + INFAST  (Plex 1080p)
   + InWonder  (Plex 1080p)
   + Just for Laughs GAGS  (Plex 1080p)
   + Lassie  (Roku 1080p)
@@ -291,6 +290,7 @@ By source: Plex 264, Roku 44
     I Survived…  (no VPN-free copy)
     Ice Road Truckers  (no VPN-free copy)
     In Depth with Graham Bensinger  (no VPN-free copy)
+    INFAST  (no VPN-free copy)
     Intervention by A&E  (no VPN-free copy)
     ION  (VPN-free copy, quality unknown)
     ION Mystery  (no VPN-free copy)
@@ -456,9 +456,8 @@ By source: Plex 264, Roku 44
     ZooMoo  (no VPN-free copy)
     ¿Qué Culpa Tiene Fatmagül?  (no VPN-free copy)
 
-[Canada]  swapped 33/102
+[Canada]  swapped 31/102
   + Always Funny Videos  (Roku 1080p)
-  + America’s Funniest Home Videos  (Plex 1080p)
   + CBC News  (Roku 1080p)
   + CraftsyTV  (Plex 1080p)
   + CTV News  (Plex 1080p)
@@ -469,7 +468,6 @@ By source: Plex 264, Roku 44
   + Game & Fish TV  (Plex 1080p)
   + Heartland  (Plex 1080p)
   + Hell's Kitchen  (Plex 1080p)
-  + INFAST  (Plex 1080p)
   + InWonder  (Plex 1080p)
   + Midsomer Murders  (Plex 1080p)
   + MovieSphere  (Plex 1080p)
@@ -493,6 +491,7 @@ By source: Plex 264, Roku 44
     48 Hours  (VPN-free copy, quality unknown)
     AFV with Alfonso Ribeiro  (no VPN-free copy)
     American Pickers  (VPN-free copy, quality unknown)
+    America’s Funniest Home Videos  (VPN-free copy, quality unknown)
     Architectural Digest  (no VPN-free copy)
     Barney and Friends  (no VPN-free copy)
     BBC Food  (no VPN-free copy)
@@ -530,6 +529,7 @@ By source: Plex 264, Roku 44
     Hollywire  (no VPN-free copy)
     Hot Ones  (VPN-free copy only 720p, Samsung 1080p)
     Hunter x Hunter  (no VPN-free copy)
+    INFAST  (no VPN-free copy)
     It’s Anime  (VPN-free copy, quality unknown)
     MeatEater  (no VPN-free copy)
     MiLB  (no VPN-free copy)
@@ -890,8 +890,7 @@ By source: Plex 264, Roku 44
     Video Game Heroes  (no VPN-free copy)
     Western Time  (no VPN-free copy)
 
-[India]  swapped 5/66
-  + INFAST  (Plex 1080p)
+[India]  swapped 4/66
   + INWONDER  (Plex 1080p)
   + NatureTime  (Plex 1080p)
   + Qwest TV  (Plex 1080p)
@@ -916,6 +915,7 @@ By source: Plex 264, Roku 44
     India Today  (no VPN-free copy)
     India TV Aap ki Adalat  (no VPN-free copy)
     India TV Yoga  (no VPN-free copy)
+    INFAST  (no VPN-free copy)
     INTROUBLE  (no VPN-free copy)
     INWILD  (no VPN-free copy)
     Jack Hanna  (no VPN-free copy)

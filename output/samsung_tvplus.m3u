@@ -356,7 +356,7 @@ https://jmp2.uk/stvp-USBD17000051M
 #EXTINF:-1 tvg-id="US4100033DZ" tvg-name="Life Below Zero" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100033DZ_20260421T133639SQUARE.png" group-title="United States" tvg-chno="1983" drm="true" license-url="https://d54or4x1qhv8g.cloudfront.net/drm/v3/license?drm-type=widevine",Life Below Zero
 https://jmp2.uk/stvp-US4100033DZ
 #EXTINF:-1 tvg-id="USBA300022JX" tvg-name="INFAST" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300022JX_20250513T012654SQUARE.png" group-title="United States" tvg-chno="1984",INFAST
-https://amg00861-amg00861c19-plex-us-3797.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestylehdde-plexus/playlist.m3u8
+https://jmp2.uk/stvp-USBA300022JX
 #EXTINF:-1 tvg-id="USAJ3504708A" tvg-name="DangerTV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504708A_20260421T133435SQUARE.png" group-title="United States" tvg-chno="1986",DangerTV
 https://jmp2.uk/rok-447d63b6da208bb796b69f0383c474a1.m3u8
 #EXTINF:-1 tvg-id="US700007CV" tvg-name="Caught on Tape" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700007CV_20251125T030913SQUARE.png" group-title="United States" tvg-chno="1988",Caught on Tape
@@ -1364,7 +1364,7 @@ https://jmp2.uk/stvp-CA4700018BI
 #EXTINF:-1 tvg-id="CA470001245" tvg-name="Xtreme Outdoor" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA470001245_20261125T214819SQUARE.png" group-title="Canada" tvg-chno="1980",Xtreme Outdoor
 https://jmp2.uk/stvp-CA470001245
 #EXTINF:-1 tvg-id="CABA800001IQ" tvg-name="INFAST" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA800001IQ_20260421T141106SQUARE.png" group-title="Canada" tvg-chno="1984",INFAST
-https://amg00861-amg00861c19-plex-us-3797.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestylehdde-plexus/playlist.m3u8
+https://jmp2.uk/stvp-CABA800001IQ
 #EXTINF:-1 tvg-id="CA1300002XC" tvg-name="DangerTV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1300002XC_20260421T140243SQUARE.png" group-title="Canada" tvg-chno="1986",DangerTV
 https://jmp2.uk/stvp-CA1300002XC
 #EXTINF:-1 tvg-id="CA1400017PU" tvg-name="Property Brothers" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400017PU_20261125T214810SQUARE.png" group-title="Canada" tvg-chno="2007",Property Brothers
@@ -1516,7 +1516,7 @@ https://jmp2.uk/stvp-CA1300001DN
 #EXTINF:-1 tvg-id="CAAJ2700029OC" tvg-name="FailArmy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ2700029OC_20260727T081531SQUARE.png" group-title="Canada" tvg-chno="2682",FailArmy
 https://jmp2.uk/stvp-CAAJ2700029OC
 #EXTINF:-1 tvg-id="CA41000088Y" tvg-name="America’s Funniest Home Videos" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA41000088Y_20260922T055917SQUARE.png" group-title="Canada" tvg-chno="2683",America’s Funniest Home Videos
-https://linear-1208.frequency.stream/mt/plex/1208/hls/master/playlist.m3u8
+https://jmp2.uk/stvp-CA41000088Y
 #EXTINF:-1 tvg-id="CABA3700001DB" tvg-name="Always Funny Videos" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABA3700001DB_20260811T043019SQUARE.png" group-title="Canada" tvg-chno="2684",Always Funny Videos
 https://jmp2.uk/rok-86c08261fc015a58866210bea63eb8f4.m3u8
 #EXTINF:-1 tvg-id="CAAJ3400013EH" tvg-name="Dry Bar Comedy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400013EH_20260421T140226SQUARE.png" group-title="Canada" tvg-chno="2686",Dry Bar Comedy
@@ -5018,7 +5018,7 @@ https://jmp2.uk/stvp-IN2400004WL
 #EXTINF:-1 tvg-id="IN4000526Y" tvg-name="Heritage+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000526Y_20260623T015034SQUARE.png" group-title="India" tvg-chno="2129",Heritage+
 https://jmp2.uk/stvp-IN4000526Y
 #EXTINF:-1 tvg-id="INBA4900004W9" tvg-name="INFAST" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900004W9_20260623T012355SQUARE.png" group-title="India" tvg-chno="2131",INFAST
-https://amg00861-amg00861c19-plex-us-3797.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestylehdde-plexus/playlist.m3u8
+https://jmp2.uk/stvp-INBA4900004W9
 #EXTINF:-1 tvg-id="INBA5100031R2" tvg-name="People are Awesome" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA5100031R2_20260623T012904SQUARE.png" group-title="India" tvg-chno="2133",People are Awesome
 https://jmp2.uk/stvp-INBA5100031R2
 #EXTINF:-1 tvg-id="IN2400001L0" tvg-name="Life+Style" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2400001L0_20260623T015224SQUARE.png" group-title="India" tvg-chno="2135",Life+Style
