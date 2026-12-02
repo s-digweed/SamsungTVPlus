@@ -1,6 +1,6 @@
-Samsung TV Plus VPN-free swaps (2026-12-02 12:00 UTC)
-Channels: 2667   geo-blocked (per geo_census.tsv): 936   swapped to a VPN-free copy: 305   still need VPN: 631 (147 of them kept at Samsung quality instead of a softer copy)
-By source: Plex 260, Roku 45
+Samsung TV Plus VPN-free swaps (2026-12-02 12:30 UTC)
+Channels: 2667   geo-blocked (per geo_census.tsv): 936   swapped to a VPN-free copy: 304   still need VPN: 632 (148 of them kept at Samsung quality instead of a softer copy)
+By source: Plex 260, Roku 44
 
 [United States]  swapped 158/451
   + 21 Jump Street  (Plex 1080p)
@@ -455,7 +455,7 @@ By source: Plex 260, Roku 45
     ZooMoo  (no VPN-free copy)
     ¿Qué Culpa Tiene Fatmagül?  (no VPN-free copy)
 
-[Canada]  swapped 31/102
+[Canada]  swapped 30/102
   + Always Funny Videos  (Roku 1080p)
   + CBC News  (Roku 1080p)
   + CraftsyTV  (Plex 1080p)
@@ -463,7 +463,6 @@ By source: Plex 260, Roku 45
   + Deal or No Deal  (Plex 1080p)
   + Duck Dynasty  (Plex 1080p)
   + Fear Factor  (Plex 1080p)
-  + FilmRise Classic TV  (Roku 720p)
   + Game & Fish TV  (Plex 1080p)
   + Heartland  (Plex 1080p)
   + Hell's Kitchen  (Plex 1080p)
@@ -517,6 +516,7 @@ By source: Plex 260, Roku 45
     Dr. G: Medical Examiner  (VPN-free copy only 720p, Samsung 1080p)
     Epic Gardening TV  (no VPN-free copy)
     FilmRise Canadien  (no VPN-free copy)
+    FilmRise Classic TV  (VPN-free copy only 720p, Samsung 1080p)
     FilmRise Free Movies  (VPN-free copy only 720p, Samsung 1080p)
     FilmRise Horror  (VPN-free copy, quality unknown)
     FilmRise True Crime  (VPN-free copy only 720p, Samsung 1080p)
