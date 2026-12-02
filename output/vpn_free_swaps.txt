@@ -1,8 +1,8 @@
-Samsung TV Plus VPN-free swaps (2026-12-02 04:00 UTC)
-Channels: 2668   geo-blocked (per geo_census.tsv): 938   swapped to a VPN-free copy: 305   still need VPN: 633 (147 of them kept at Samsung quality instead of a softer copy)
+Samsung TV Plus VPN-free swaps (2026-12-02 04:30 UTC)
+Channels: 2667   geo-blocked (per geo_census.tsv): 936   swapped to a VPN-free copy: 305   still need VPN: 631 (147 of them kept at Samsung quality instead of a softer copy)
 By source: Plex 260, Roku 45
 
-[United States]  swapped 158/452
+[United States]  swapped 158/451
   + 21 Jump Street  (Plex 1080p)
   + 4UV  (Plex 1080p)
   + 50 Cent Action  (Plex 1080p)
@@ -220,7 +220,7 @@ By source: Plex 260, Roku 45
     CINEVAULT: Westerns  (no VPN-free copy)
     Circle  (no VPN-free copy)
     CJ ENM K-Food & Travel  (no VPN-free copy)
-    CJ ENM K-Novela en Espanol  (no VPN-free copy)
+    CJ ENM K-Novelas en Espanol  (no VPN-free copy)
     CJ ENM K-POP  (no VPN-free copy)
     CJ ENM K-Stories  (no VPN-free copy)
     Clarity 4K  (no VPN-free copy)
@@ -254,7 +254,6 @@ By source: Plex 260, Roku 45
     Epic Gardening TV  (no VPN-free copy)
     Escape Perfecto  (no VPN-free copy)
     FailArmy  (VPN-free copy, quality unknown)
-    Fall Vibes  (no VPN-free copy)
     Family Feud Classic  (VPN-free copy, quality unknown)
     Fear Zone  (no VPN-free copy)
     Felicity  (no VPN-free copy)
@@ -275,6 +274,7 @@ By source: Plex 260, Roku 45
     Grjngo  (no VPN-free copy)
     Hagerty  (no VPN-free copy)
     Hallmark Holiday Favorites  (no VPN-free copy)
+    Hanukkah Vibes  (no VPN-free copy)
     HappyKids  (no VPN-free copy)
     Historia  (no VPN-free copy)
     History & Warfare Now  (no VPN-free copy)
@@ -290,10 +290,10 @@ By source: Plex 260, Roku 45
     I Survived…  (no VPN-free copy)
     Ice Road Truckers  (no VPN-free copy)
     In Depth with Graham Bensinger  (no VPN-free copy)
-    INFAST  (no VPN-free copy)
     Intervention by A&E  (no VPN-free copy)
     ION  (VPN-free copy, quality unknown)
     ION Mystery  (no VPN-free copy)
+    IRONBOAR  (no VPN-free copy)
     Island Vibes  (no VPN-free copy)
     It’s Anime  (VPN-free copy, quality unknown)
     Jamie Oliver  (no VPN-free copy)
@@ -342,7 +342,6 @@ By source: Plex 260, Roku 45
     Ninja Kidz  (no VPN-free copy)
     Novelas Turcas  (no VPN-free copy)
     Outside TV  (no VPN-free copy)
-    Overtime  (no VPN-free copy)
     Pawn Stars  (no VPN-free copy)
     Peppa Pig & Friends  (no VPN-free copy)
     Perform  (no VPN-free copy)
@@ -529,7 +528,7 @@ By source: Plex 260, Roku 45
     Hollywire  (no VPN-free copy)
     Hot Ones  (VPN-free copy only 720p, Samsung 1080p)
     Hunter x Hunter  (no VPN-free copy)
-    INFAST  (no VPN-free copy)
+    IRONBOAR  (no VPN-free copy)
     It’s Anime  (VPN-free copy, quality unknown)
     MeatEater  (no VPN-free copy)
     MiLB  (no VPN-free copy)
@@ -890,7 +889,7 @@ By source: Plex 260, Roku 45
     Video Game Heroes  (no VPN-free copy)
     Western Time  (no VPN-free copy)
 
-[India]  swapped 4/66
+[India]  swapped 4/65
   + INWONDER  (Plex 1080p)
   + NatureTime  (Plex 1080p)
   + Qwest TV  (Plex 1080p)
@@ -945,7 +944,6 @@ By source: Plex 260, Roku 45
     WedoTV Movies  (no VPN-free copy)
     WedoTV Sports  (no VPN-free copy)
     Wild Stuff  (no VPN-free copy)
-    WION  (no VPN-free copy)
     Xplore  (no VPN-free copy)
     Zee 24 Ghanta  (no VPN-free copy)
     Zee 24 Kalak  (no VPN-free copy)
