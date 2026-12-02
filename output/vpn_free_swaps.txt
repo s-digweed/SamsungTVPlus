@@ -1,8 +1,8 @@
-Samsung TV Plus VPN-free swaps (2026-12-02 03:00 UTC)
-Channels: 2668   geo-blocked (per geo_census.tsv): 938   swapped to a VPN-free copy: 304   still need VPN: 634 (148 of them kept at Samsung quality instead of a softer copy)
-By source: Plex 260, Roku 44
+Samsung TV Plus VPN-free swaps (2026-12-02 03:30 UTC)
+Channels: 2668   geo-blocked (per geo_census.tsv): 938   swapped to a VPN-free copy: 305   still need VPN: 633 (147 of them kept at Samsung quality instead of a softer copy)
+By source: Plex 260, Roku 45
 
-[United States]  swapped 157/452
+[United States]  swapped 158/452
   + 21 Jump Street  (Plex 1080p)
   + 4UV  (Plex 1080p)
   + 50 Cent Action  (Plex 1080p)
@@ -52,6 +52,7 @@ By source: Plex 260, Roku 44
   + Estrella TV  (Plex 1080p)
   + Fear Factor  (Plex 1080p)
   + FilmRise Western  (Roku 720p)
+  + Forensic Files  (Roku 720p)
   + FOX Sports  (Plex 1080p)
   + FOX Weather  (Plex 1080p)
   + FreeTV Estelar  (Roku 1080p)
@@ -260,7 +261,6 @@ By source: Plex 260, Roku 44
     Field & Stream  (no VPN-free copy)
     FIFA+  (no VPN-free copy)
     FilmRise Anime  (no VPN-free copy)
-    Forensic Files  (VPN-free copy, quality unknown)
     Forged In Fire  (no VPN-free copy)
     Formula 1 Channel  (no VPN-free copy)
     FOX SOUL  (no VPN-free copy)
