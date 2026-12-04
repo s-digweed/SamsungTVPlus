@@ -1,6 +1,6 @@
-Samsung TV Plus VPN-free swaps (2026-12-04 10:30 UTC)
-Channels: 2690   geo-blocked (per geo_census.tsv): 936   swapped to a VPN-free copy: 304   still need VPN: 632 (148 of them kept at Samsung quality instead of a softer copy)
-By source: Plex 260, Roku 44
+Samsung TV Plus VPN-free swaps (2026-12-04 11:00 UTC)
+Channels: 2690   geo-blocked (per geo_census.tsv): 936   swapped to a VPN-free copy: 305   still need VPN: 631 (148 of them kept at Samsung quality instead of a softer copy)
+By source: Plex 261, Roku 44
 
 [United States]  swapped 158/451
   + 21 Jump Street  (Plex 1080p)
@@ -889,11 +889,12 @@ By source: Plex 260, Roku 44
     Video Game Heroes  (no VPN-free copy)
     Western Time  (no VPN-free copy)
 
-[India]  swapped 4/65
+[India]  swapped 5/65
   + INWONDER  (Plex 1080p)
   + NatureTime  (Plex 1080p)
   + Qwest TV  (Plex 1080p)
   + TRACE Urban  (Plex 1080p)
+  + WedoTV Cars  (Plex 1080p)
     9X Jalwa  (no VPN-free copy)
     9X Jhakaas  (no VPN-free copy)
     9X Tashan  (no VPN-free copy)
@@ -939,7 +940,6 @@ By source: Plex 260, Roku 44
     TRACE Sport Stars  (no VPN-free copy)
     Travelxp HD  (no VPN-free copy)
     WedoTV Big Stories  (no VPN-free copy)
-    WedoTV Cars  (no VPN-free copy)
     WedoTV Get Factual  (no VPN-free copy)
     WedoTV Movies  (no VPN-free copy)
     WedoTV Sports  (no VPN-free copy)
