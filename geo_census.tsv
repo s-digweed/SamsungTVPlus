@@ -27,7 +27,7 @@ AT20000077X	200	sis-global.prod.samsungtv.plus	Island Vibes
 AT2000008Q7	200	sis-global.prod.samsungtv.plus	Ocean Vibes
 AT20000098I	200	sis-global.prod.samsungtv.plus	Rainy Day Vibes
 AT2000010RT	200	sis-global.prod.samsungtv.plus	Storm Vibes
-AT2000011A3	200	sis-global.prod.samsungtv.plus	Fall Vibes
+AT2000011A3	200	sis-global.prod.samsungtv.plus	Winter Vibes
 AT2000029T	200	d220p6qs4hisbq.cloudfront.net	The Jamie Oliver Channel
 AT2100002QM	200	d3dcvvsp0ku4j0.cloudfront.net	Sony One Comedy TV
 AT2100004P1	200	amg00793-amg00793c54-samsung-de-9353.playouts.now.amagi.tv	BBC Series
@@ -51,6 +51,8 @@ AT27000035R	403	amg00771-amg00771c21-amgplt0009.playout.now3.amagi.tv	ZDF Zuhaus
 AT2800001N5	200	dp1dtoittn8vw.cloudfront.net	Big Brother Classics
 AT28000027U	200	sis-global.prod.samsungtv.plus	Stadt Land Kunst
 AT280000324	403	amg22077-amg22077c60-amgplt0008.playout.now3.amagi.tv	BBC Lifestyle
+AT28000054P	200	playout.pegasus.funkechannels.de	Find the Pro
+AT2800006N0	200	playout.pegasus.funkechannels.de	TV total
 AT300000183	200	german-cinema-rakuten-tv-at.fast.rakuten.tv	Deutsches Kino - Rakuten TV
 AT30000053R	200	playout.pegasus.funkechannels.de	Dating hinter Gittern
 AT3000006M1	200	playout.pegasus.funkechannels.de	AMC Stories
@@ -79,6 +81,8 @@ AT3800003H7	200	9be3dee8.wurl.com	Weihnachtskino
 AT400001GG	403	amg02757-amg02757c3-samsung-at-2762.playouts.now.amagi.tv	LooLoo Kids
 AT4100001P2	200	djzmapm3qrsk9.cloudfront.net	Mark Rober TV
 AT4100002MY	200	dxmoeqdep5wd4.cloudfront.net	Rabbids Invasion
+AT41000030J	403	sis-global.prod.samsungtv.plus	Christmas Vibes
+AT4100004H9	403	sis-global.prod.samsungtv.plus	Holiday Fireplace Vibes
 AT430000288	200	9c6375466a80485bba47a5c9e69730e4.mediatailor.us-east-1.amazonaws.com	Sparkle Movies
 AT44000011M	403	amg00771-amg00771c20-amgplt0009.playout.now3.amagi.tv	Metal.Rocks
 AT4400002IB	200	d6a04f363ebf478e8233e20bbba1d6c7.mediatailor.us-east-1.amazonaws.com	Andromeda
@@ -173,7 +177,7 @@ ATBD390000167	403	amg00771-kochmedia-amg00771c1-samsung-at-1175.playouts.now.ama
 ATBD5000001SF	403	amg00609-palatinmedia-amg00609c4-samsung-gb-2120.playouts.now.amagi.tv	Top Filme
 ATBD5000002B1	403	amg01866-mmagfast-amg01866c3-samsung-at-2125.playouts.now.amagi.tv	World of Freesports - WoF
 ATBD700001VF	200	dzoy1sn6ieaf7.cloudfront.net	DAZN Rise
-ATBD800001VA	200	sis-global.prod.samsungtv.plus	CNN
+ATBD800001VA	200	dqmhiwgbe98iq.cloudfront.net	CNN
 CA1000001O6	200	d2vxb93jn5w3dq.cloudfront.net	Yu-Gi-Oh
 CA1000003PR	200	sis-global.prod.samsungtv.plus	SMTOWN
 CA1000004ZW	403	sis-global.prod.samsungtv.plus	MotoAmerica TV
@@ -194,7 +198,7 @@ CA1400007U9	403	sis-global.prod.samsungtv.plus	Corner Gas Channel by CTV
 CA1400008DK	200	sis-global.prod.samsungtv.plus	Noovo cinéma
 CA1400009E5	200	sis-global.prod.samsungtv.plus	The Mightiest by CTV
 CA14000105P	200	sis-global.prod.samsungtv.plus	CTV Gridlock
-CA14000121V	200	d1jy8qdg9df0z8.cloudfront.net	Fall Vibes
+CA14000121V	200	d1jy8qdg9df0z8.cloudfront.net	Hanukkah Vibes
 CA1400014EH	403	sis-global.prod.samsungtv.plus	American Pickers
 CA1400015BB	200	dmodydjdyldwa.cloudfront.net	Rainy Day Vibes
 CA140001684	200	d2qd58bjacoakm.cloudfront.net	Island Vibes
@@ -209,9 +213,9 @@ CA1500004OB	403	sis-global.prod.samsungtv.plus	MovieSphere
 CA17000023Q	403	sis-global.prod.samsungtv.plus	CJ ENM K-Stories
 CA1700003M0	200	d34k9rat0ay5qi.cloudfront.net	CJ ENM K-Food & Travel
 CA1700004QS	200	ads.its-newid.net	K-Drama+
-CA1700005X1	200	d1udjar903d885.cloudfront.net	Mr. Bean Animated
-CA1700006FC	200	d3gghimt7ykhe7.cloudfront.net	BizaarTV
-CA1700007YN	200	sis-global.prod.samsungtv.plus	Donut
+CA1700005X1	403	sis-global.prod.samsungtv.plus	Mr. Bean Animated
+CA1700006FC	200	sis-global.prod.samsungtv.plus	BizaarTV
+CA1700007YN	403	sis-global.prod.samsungtv.plus	Donut
 CA18000010N	403	sis-global.prod.samsungtv.plus	Fear Factor
 CA18000032W	200	sis-global.prod.samsungtv.plus	NEW KMOVIES
 CA1800004L7	200	d6r160w0yf86f.cloudfront.net	NEW KPOP
@@ -240,17 +244,17 @@ CA2400002V9	403	sis-global.prod.samsungtv.plus	Business Insider
 CA2600001D9	200	sis-global.prod.samsungtv.plus	One Championship TV
 CA2600002F9	403	sis-global.prod.samsungtv.plus	BuzzFeed Tasty
 CA2600003M4	403	sis-global.prod.samsungtv.plus	BuzzFeed Unsolved
-CA2600004XW	403	sis-global.prod.samsungtv.plus	CraftsyTV
-CA2600005VD	200	dixzk847ajj2t.cloudfront.net	In Depth with Graham Bensinger
+CA2600004XW	200	sis-global.prod.samsungtv.plus	CraftsyTV
+CA2600005VD	403	sis-global.prod.samsungtv.plus	In Depth with Graham Bensinger
 CA26000068X	403	sis-global.prod.samsungtv.plus	Silent Witness & New Tricks
 CA2700001AQ	403	sis-global.prod.samsungtv.plus	Hunter x Hunter
-CA2700002RF	200	ddie39xv9rqqa.cloudfront.net	JoJo's Bizarre Adventure
+CA2700002RF	403	sis-global.prod.samsungtv.plus	JoJo's Bizarre Adventure
 CA29000043R	200	d3of7a1g4iro2s.cloudfront.net	Luxe Fireplace Vibes
 CA2900005KG	200	d109gxe5or8ztt.cloudfront.net	Cozy Vibes
 CA290000616	200	sis-global.prod.samsungtv.plus	Hagerty
 CA2900007ZL	403	sis-global.prod.samsungtv.plus	Hot Ones
 CA2900008Y0	403	sis-global.prod.samsungtv.plus	Death Valley Days
-CA2900009GM	200	d33bgy8n90dlzp.cloudfront.net	Mythical 24/7
+CA2900009GM	200	sis-global.prod.samsungtv.plus	Mythical 24/7
 CA2900011BJ	200	d34o9l4449wcay.cloudfront.net	Kartoon Channel!
 CA2900012S9	200	sis-global.prod.samsungtv.plus	UFC
 CA29000139Y	200	d2t4iduibeijk8.cloudfront.net	Stingray Franco Retro
@@ -260,17 +264,17 @@ CA290001647	200	d13ft2yd0irund.cloudfront.net	Stingray Franco Pop
 CA2900017MW	200	d1qpj8iys7egju.cloudfront.net	Stingray Nostalgie
 CA29000183M	200	d2omcui9vo8kvv.cloudfront.net	Stingray Franco Country
 CA2900020SZ	403	sis-global.prod.samsungtv.plus	Cosmos
-CA300017ZS	200	dn66pt4dwq132.cloudfront.net	Love Pets
-CA3100001IB	200	d31fo9ud49za7k.cloudfront.net	MrBeast
+CA300017ZS	403	sis-global.prod.samsungtv.plus	Love Pets
+CA3100001IB	403	sis-global.prod.samsungtv.plus	MrBeast
 CA31000029Z	200	sis-global.prod.samsungtv.plus	Scare Tactics
 CA3400002KP	200	d2t1k24r06jdq7.cloudfront.net	Dog Whisperer
-CA34000033Z	200	sis-global.prod.samsungtv.plus	Hearties
+CA34000033Z	403	sis-global.prod.samsungtv.plus	Hearties
 CA3400004MA	200	d3oo71s1yoendy.cloudfront.net	ducktv
 CA34000054K	200	sis-global.prod.samsungtv.plus	Dungeons & Dragons: Adventures
 CA35000025N	200	sis-global.prod.samsungtv.plus	CTV Gets Real
 CA3500003OX	200	sis-global.prod.samsungtv.plus	PFL
 CA35000044I	403	sis-global.prod.samsungtv.plus	FilmRise Horror
-CA3500005NS	403	sis-global.prod.samsungtv.plus	FilmRise Canadien
+CA3500005NS	200	sis-global.prod.samsungtv.plus	FilmRise Canadien
 CA3500006PD	403	sis-global.prod.samsungtv.plus	GET Comedy
 CA35000078O	200	sis-global.prod.samsungtv.plus	Cinevault Westerns
 CA36000019W	403	sis-global.prod.samsungtv.plus	The NBA Channel
@@ -282,7 +286,7 @@ CA390001798	403	sis-global.prod.samsungtv.plus	The Judge Judy Channel
 CA3900025I5	403	sis-global.prod.samsungtv.plus	48 Hours
 CA390002621	403	sis-global.prod.samsungtv.plus	CBS News 24/7
 CA3900028KU	403	sis-global.prod.samsungtv.plus	Barney and Friends
-CA40000064R	200	d28yxs3rgz4ad8.cloudfront.net	Letterman TV
+CA40000064R	403	sis-global.prod.samsungtv.plus	Letterman TV
 CA4000007K0	403	sis-global.prod.samsungtv.plus	BuzzFeed Celeb
 CA4000013R	403	sis-global.prod.samsungtv.plus	Stingray Holidayscapes
 CA400002ZK	200	d1vjneokstyw22.cloudfront.net	Stingray DJAZZ
@@ -298,7 +302,7 @@ CA4400001O0	403	sis-global.prod.samsungtv.plus	Game & Fish TV
 CA44000025P	403	sis-global.prod.samsungtv.plus	Grjngo
 CA4400004GC	403	sis-global.prod.samsungtv.plus	Series K Edge
 CA4400005ZN	403	sis-global.prod.samsungtv.plus	Series K Legacy
-CA4500001CL	200	sis-global.prod.samsungtv.plus	The Martha Stewart Channel
+CA4500001CL	403	sis-global.prod.samsungtv.plus	The Martha Stewart Channel
 CA4500002UA	403	sis-global.prod.samsungtv.plus	The Emeril Lagasse Channel
 CA4600001IG	403	sis-global.prod.samsungtv.plus	Murdoch Mysteries
 CA4600002Z5	200	d2cl1el9rijm1y.cloudfront.net	CBC News PEI
@@ -336,14 +340,14 @@ CA4700017S7	200	dtc586pq0261s.cloudfront.net	The First 48
 CA4700018BI	403	sis-global.prod.samsungtv.plus	Deal Zone
 CA50000031X	200	d1rx8pjz5li55.cloudfront.net	The Yorkshire Vet
 CA5000004ZC	403	sis-global.prod.samsungtv.plus	Price is Right
-CA500011P3	200	d1wxmtulekqzz5.cloudfront.net	Lucky Dog
+CA500011P3	403	sis-global.prod.samsungtv.plus	Lucky Dog
 CA51000018R	403	sis-global.prod.samsungtv.plus	Pokémon
 CA600001C3	200	dym0m3hpk8pit.cloudfront.net	History & Warfare
 CA600002VE	200	d2s4118uj9kxde.cloudfront.net	ZenLIFE by Stingray
 CA7000015K	200	d2kmxmbhrpvba1.cloudfront.net	Ocean Vibes
 CA700002VS	403	sis-global.prod.samsungtv.plus	NASCAR Channel
 CA700003CI	200	dl9q8w9w4klyi.cloudfront.net	Cutlers Court
-CA700004T7	200	d3gceruqkm84mf.cloudfront.net	Let's Make A Deal Classic
+CA700004T7	403	sis-global.prod.samsungtv.plus	Let's Make A Deal Classic
 CA800002TN	403	sis-global.prod.samsungtv.plus	OUTflix Proud
 CA800004UD	403	sis-global.prod.samsungtv.plus	Z Nation
 CA9000027P	200	sis-global.prod.samsungtv.plus	Intervention
@@ -360,8 +364,8 @@ CAAJ1700002PA	200	d35ndmzqbkabyk.cloudfront.net	The Asylum
 CAAJ27000079E	403	sis-global.prod.samsungtv.plus	FilmRise True Crime
 CAAJ2700008QA	403	sis-global.prod.samsungtv.plus	FilmRise Classic TV
 CAAJ2700011IF	200	d1si3n1st4nkgb.cloudfront.net	NBC News NOW
-CAAJ2700012PP	200	sis-global.prod.samsungtv.plus	Forensic Files
-CAAJ27000135F	200	sis-global.prod.samsungtv.plus	Unsolved Mysteries
+CAAJ2700012PP	403	sis-global.prod.samsungtv.plus	Forensic Files
+CAAJ27000135F	403	sis-global.prod.samsungtv.plus	Unsolved Mysteries
 CAAJ2700014EE	200	dsbrl0ravkyga.cloudfront.net	FilmRise Action
 CAAJ27000159K	200	d37ics7ux349fy.cloudfront.net	FilmRise Western
 CAAJ2700027GW	200	dk4ihi7kn1rqu.cloudfront.net	Game Show Central
@@ -377,14 +381,14 @@ CAAJ3400009KT	200	sis-global.prod.samsungtv.plus	CINEVAULT: Classics
 CAAJ3400013EH	200	a62dfa89365b4019a6af9310e199d004.mediatailor.us-east-1.amazonaws.com	Dry Bar Comedy
 CAAJ34000158F	200	9cd9410130db4466b2fc456b6885dfc8.mediatailor.us-east-1.amazonaws.com	MHz Now
 CAAJ3400016J9	200	sis-global.prod.samsungtv.plus	The Design Network
-CAAJ3400017AE	200	d2vmei8ho9s9hz.cloudfront.net	MagellanTV Wildest
+CAAJ3400017AE	403	sis-global.prod.samsungtv.plus	MagellanTV Wildest
 CAAJ40000077N	403	sis-global.prod.samsungtv.plus	FilmRise Free Movies
 CABA3700001DB	403	sis-global.prod.samsungtv.plus	Always Funny Videos
 CABA3700002ML	200	d36coxd3lbz4i6.cloudfront.net	Baywatch
 CABA3700003NA	200	dbcn6sz7b99tq.cloudfront.net	Moonbug
 CABA3700005AD	403	sis-global.prod.samsungtv.plus	Court TV
 CABA3700006IC	403	sis-global.prod.samsungtv.plus	TNA Wrestling
-CABA800001IQ	403	cdn-ue1-prod.tsv2.amagi.tv	INFAST
+CABA800001IQ	403	cdn-ue1-prod.tsv2.amagi.tv	IRONBOAR
 CABA800002RW	403	cdn-uw2-prod.tsv2.amagi.tv	InWonder
 CABA8000043F	200	sis-global.prod.samsungtv.plus	beIN SPORTS XTRA
 CABA800009T5	200	sis-global.prod.samsungtv.plus	Haunt TV
@@ -403,7 +407,7 @@ CABB26000082J	200	d3191hwu0zky.cloudfront.net	21 Jump Street
 CABB2600009WE	403	sis-global.prod.samsungtv.plus	Dr. G: Medical Examiner
 CABB2600017ZU	200	d1ufum91jeaftb.cloudfront.net	XITE 80s Flashback
 CABB2600018T4	200	d2pfujqolhtjmo.cloudfront.net	XITE 90s Throwback
-CABB260002016	200	sis-global.prod.samsungtv.plus	Fireplace Vibes
+CABB260002016	403	sis-global.prod.samsungtv.plus	Fireplace Vibes
 CABC2300001X9	200	dlkztgkqn0xho.cloudfront.net	The Jack Hanna Channel
 CABC2300002VB	200	dx4dncxv9yow8.cloudfront.net	Xplore
 CABC23000035R	403	sis-global.prod.samsungtv.plus	Hollywire
@@ -411,7 +415,7 @@ CABC2300004A4	403	sis-global.prod.samsungtv.plus	Top Gear
 CABC23000056U	403	sis-global.prod.samsungtv.plus	Midsomer Murders
 CABC2300006OP	200	d19y1nf2t19re.cloudfront.net	NHRA TV
 CABC2300007YT	200	sis-global.prod.samsungtv.plus	Western Bound
-CABC2300009KD	403	sis-global.prod.samsungtv.plus	CBC News
+CABC2300009KD	200	sis-global.prod.samsungtv.plus	CBC News
 CABC2300010E4	403	sis-global.prod.samsungtv.plus	Radio-Canada INFO
 CABC2300012FY	200	d16il2pp0nyytq.cloudfront.net	RetroCrush
 CABC230001363	200	dsqc6t9mmrr3w.cloudfront.net	LEGO Channel
@@ -429,7 +433,7 @@ CABC52000165E	403	sis-global.prod.samsungtv.plus	Vevo Country
 CABC52000180Z	403	sis-global.prod.samsungtv.plus	Vevo Pop
 CABC5200019FS	200	sis-global.prod.samsungtv.plus	Degrassi
 CABC5200020WJ	200	d12nr4pgtg3ddm.cloudfront.net	Comedy Dynamics
-CABC5200021HG	200	d32ado9k390wwh.cloudfront.net	Midnight Pulp
+CABC5200021HG	200	sis-global.prod.samsungtv.plus	Midnight Pulp
 CABC5200022N1	200	sis-global.prod.samsungtv.plus	Homeful
 CABD1200001SY	200	sis-global.prod.samsungtv.plus	Gravitas Movies
 CABD1200002T9	403	sis-global.prod.samsungtv.plus	Tastemade
@@ -446,7 +450,7 @@ CABD120001993	403	sis-global.prod.samsungtv.plus	XITE Country Today
 CABD1200021MS	200	d2oz370wb3h6u8.cloudfront.net	XITE R&B Classic Jams
 CABD1200023UJ	200	d2xm7fwgbakh1x.cloudfront.net	XITE Classic Country
 CABD12000247O	200	dpiiactq1696k.cloudfront.net	batteryPOP
-CABD1200025IX	200	d3vvdrvjzqenni.cloudfront.net	Stingray Hot Country
+CABD1200025IX	200	d3vvdrvjzqenni.cloudfront.net	Stingray Hot Country Christmas
 CABD1200026VA	200	d3uxosqg068ynv.cloudfront.net	Stingray Remember The '80s
 CABD1200027JL	200	d2afztn2xmpekq.cloudfront.net	Stingray Today's Latin Pop
 CABD1200028QO	200	d3lf7ucgg5amq8.cloudfront.net	Stingray Flashback '70s
@@ -464,7 +468,7 @@ CABD1200040JI	200	dmpuk9qzz3g0l.cloudfront.net	Baby Einstein
 CABD1200041NC	403	sis-global.prod.samsungtv.plus	Cheaters
 CABD1200043OK	200	sis-global.prod.samsungtv.plus	CBC Comedy
 CABD1700001QB	403	sis-global.prod.samsungtv.plus	PBS Antiques Roadshow
-CABD1700002R4	403	sis-global.prod.samsungtv.plus	Conan O'Brien TV
+CABD1700002R4	200	sis-global.prod.samsungtv.plus	Conan O'Brien TV
 CABD1700003AY	200	ddtlsy98mn5zb.cloudfront.net	ZooMoo
 CABD17000043J	200	d33m2dcwuwzaia.cloudfront.net	XITE Celebrates
 CH1000001V1	200	af69da5c.wurl.com	Wheels & Steel
@@ -492,7 +496,7 @@ CH2100006ZQ	200	sis-global.prod.samsungtv.plus	Island Vibes
 CH2100007I1	200	sis-global.prod.samsungtv.plus	Ocean Vibes
 CH21000081B	200	sis-global.prod.samsungtv.plus	Rainy Day Vibes
 CH2100009KM	200	sis-global.prod.samsungtv.plus	Storm Vibes
-CH21000103W	200	sis-global.prod.samsungtv.plus	Fall Vibes
+CH21000103W	200	sis-global.prod.samsungtv.plus	Winter Vibes
 CH220000164	200	d3qn321id6faxi.cloudfront.net	Fireplace Vibes
 CH2200005L8	200	sis-global.prod.samsungtv.plus	N24 Doku
 CH2200006VD	200	sis-global.prod.samsungtv.plus	Welt
@@ -514,6 +518,8 @@ CH270000346	403	amg00771-amg00771c21-amgplt0010.playout.now3.amagi.tv	ZDF Zuhaus
 CH28000014U	200	d2f4mm2tqman4q.cloudfront.net	Big Brother Classics
 CH2800002MM	200	sis-global.prod.samsungtv.plus	Stadt Land Kunst
 CH2800003OL	403	amg22077-amg22077c60-amgplt0008.playout.now3.amagi.tv	BBC Lifestyle
+CH2800005Q6	200	playout.pegasus.funkechannels.de	Find the Pro
+CH28000069G	200	playout.pegasus.funkechannels.de	TV total
 CH2900003UZ	200	shark-tv-ch.fast.rakuten.tv	Shark TV
 CH3000001PT	200	german-cinema-rakuten-tv-ch.fast.rakuten.tv	Deutsches Kino - Rakuten TV
 CH3000003NM	200	playout.pegasus.funkechannels.de	Dating hinter Gittern
@@ -544,6 +550,8 @@ CH40000020D	200	sis-global.prod.samsungtv.plus	RMC Life
 CH4000005UZ	200	confessions-intimes-ch.fast.rakuten.tv	Confessions Intimes
 CH4100001ZY	200	d38j8yot18dj82.cloudfront.net	Mark Rober TV
 CH41000023N	200	d31dz7zml5ssng.cloudfront.net	Les Lapins Crétins
+CH410000392	403	sis-global.prod.samsungtv.plus	Christmas Vibes
+CH4100004QS	403	sis-global.prod.samsungtv.plus	Holiday Fireplace Vibes
 CH4300002NC	200	1531115c6a5540888408dae723d9b224.mediatailor.us-east-1.amazonaws.com	Sparkle Movies
 CH4400001YI	403	amg00771-amg00771c5-samsung-ch-11622.playouts.now.amagi.tv	Metal.Rocks
 CH4400002F5	200	cb751935899a4607bc96403b30776e89.mediatailor.us-east-1.amazonaws.com	Andromeda
@@ -653,7 +661,7 @@ CHBD5000001T0	403	amg01866-mmagfast-amg01866c3-samsung-ch-2126.playouts.now.amag
 CHBD5000002CB	403	amg00609-palatinmedia-amg00609c4-samsung-ch-2121.playouts.now.amagi.tv	Top Filme
 CHBD5100001EF	200	sis-global.prod.samsungtv.plus	ADN [FR]
 CHBD600003EI	200	cdn-uw2-prod.tsv2.amagi.tv	Film Al Femminile - Wedo Movies [IT]
-CHBD800001D0	200	sis-global.prod.samsungtv.plus	CNN
+CHBD800001D0	200	d3508xo7u38fy2.cloudfront.net	CNN
 DE1000001CT	200	playout.pegasus.funkechannels.de	Herzfrequenz
 DE1000002V4	200	sis-global.prod.samsungtv.plus	SMTOWN
 DE1000003CQ	200	c42f2b6d.wurl.com	Wheels & Steel
@@ -681,7 +689,7 @@ DE17000032I	200	ads.its-newid.net	NEW KPOP
 DE1800009MU	200	sis-global.prod.samsungtv.plus	Rainy Day Vibes
 DE18000103J	200	sis-global.prod.samsungtv.plus	Island Vibes
 DE1800011L9	200	sis-global.prod.samsungtv.plus	Ocean Vibes
-DE1800012WI	200	sis-global.prod.samsungtv.plus	Fall Vibes
+DE1800012WI	200	sis-global.prod.samsungtv.plus	Winter Vibes
 DE1900001NT	200	f471ab96a3f745f089dc13dd64e48fcf.mediatailor.us-east-1.amazonaws.com	Himmlisches Kino
 DE19000024P	200	sis-global.prod.samsungtv.plus	Cozy Vibes
 DE1900003LE	200	sis-global.prod.samsungtv.plus	Storm Vibes
@@ -717,6 +725,8 @@ DE26000096S	200	top-movies-rakuten-tv-de.fast.rakuten.tv	Top Filme - Rakuten TV
 DE2800002LK	200	d1nt1nxxo6buj.cloudfront.net	Big Brother Classics
 DE2800003GT	200	sis-global.prod.samsungtv.plus	Stadt Land Kunst
 DE2800004RR	403	amg22077-amg22077c60-amgplt0008.playout.now3.amagi.tv	BBC Lifestyle
+DE280000601	200	playout.pegasus.funkechannels.de	Find the Pro
+DE2800007JB	200	playout.pegasus.funkechannels.de	TV total
 DE2900003ED	403	amg00793-amg00793c32-samsung-de-4961.playouts.now.amagi.tv	BBC History
 DE30000067I	200	german-cinema-rakuten-tv-de.fast.rakuten.tv	Deutsches Kino - Rakuten TV
 DE3000008RT	200	playout.pegasus.funkechannels.de	Dating hinter Gittern
@@ -761,6 +771,8 @@ DE400011F2	403	amg01866-amg01866c6-samsung-de-7560.playouts.now.amagi.tv	Telenov
 DE400012YD	401	amg01866-amg01866c5-samsung-de-7559.playouts.now.amagi.tv	KultKrimi
 DE4100001GN	200	d3f4pisu43gxke.cloudfront.net	Mark Rober TV
 DE4100002KC	200	dh99klhisagwv.cloudfront.net	Rabbids Invasion
+DE41000037H	403	sis-global.prod.samsungtv.plus	Christmas Vibes
+DE4100004O7	403	sis-global.prod.samsungtv.plus	Holiday Fireplace Vibes
 DE4300001HK	200	7eb2f883.wurl.com	ARD Plus Krimi
 DE4300003MR	403	amg01821-amg01821c36-samsung-de-10521.playouts.now.amagi.tv	Nachrichten 360
 DE43000043H	200	3376a288dc14414392d743d117771979.mediatailor.us-east-1.amazonaws.com	Sparkle Movies
@@ -870,7 +882,7 @@ DEBD5000001VL	403	amg00609-palatinmedia-amg00609c4-samsung-de-2122.playouts.now.
 DEBD5000002EW	403	amg01866-mmagfast-amg01866c3-samsung-de-2127.playouts.now.amagi.tv	World of Freesports - WoF
 DEBD5100001XP	200	dzf1g9ummlgxt.cloudfront.net	SuperToons TV
 DEBD700001C5	200	d15wl48ho78lc9.cloudfront.net	DAZN Rise
-DEBD800001S4	200	sis-global.prod.samsungtv.plus	CNN
+DEBD800001S4	200	d3bp6dwmpbdajl.cloudfront.net	CNN
 ES1000001EF	200	sis-global.prod.samsungtv.plus	SMTOWN
 ES1100001MT	403	amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv	Barça 24H
 ES12000024R	401	amg01821-amg01821c20-samsung-es-3201.playouts.now.amagi.tv	Historia y Vida
@@ -889,7 +901,7 @@ ES1600003FF	200	d1si3n1st4nkgb.cloudfront.net	Planeta Salvaje
 ES1600004JV	200	d1si3n1st4nkgb.cloudfront.net	Todo Crimen
 ES1600006S8	200	d1si3n1st4nkgb.cloudfront.net	LOL España
 ES1600007AI	200	d1si3n1st4nkgb.cloudfront.net	Teletubbies
-ES1700003C6	200	d12gw43btk2com.cloudfront.net	CJ ENM K-Novela en Español
+ES1700003C6	200	d12gw43btk2com.cloudfront.net	CJ ENM K-Novelas en Español
 ES170000433	200	ads.its-newid.net	NEW K-MOVIES
 ES1700005ME	200	ads.its-newid.net	NEW KPOP
 ES17000065P	200	ads.its-newid.net	BABY SHARK TV
@@ -899,17 +911,17 @@ ES1800005H2	403	amg22077-amg22077c32-amgplt0006.playout.now3.amagi.tv	BBC Histor
 ES1800006ZS	200	sis-global.prod.samsungtv.plus	Rainy Day Vibes
 ES1800007GH	200	sis-global.prod.samsungtv.plus	Island Vibes
 ES1800008X7	200	sis-global.prod.samsungtv.plus	Ocean Vibes
-ES1800009VX	200	sis-global.prod.samsungtv.plus	Fall Vibes
+ES1800009VX	200	sis-global.prod.samsungtv.plus	Winter Vibes
 ES190000224	200	sis-global.prod.samsungtv.plus	Cozy Vibes
 ES1900003JT	200	sis-global.prod.samsungtv.plus	Storm Vibes
 ES20000065W	403	amg01935-amg01935c1-amgplt0006.playout.now3.amagi.tv	Tennis+
-ES200040YF	200	d1cdbjwcc8turk.cloudfront.net	Series K DRAMA
-ES200041FT	200	d355asnb0wqsbg.cloudfront.net	Series K COMEDIA ROMÁNTICA
+ES200040YF	200	sis-global.prod.samsungtv.plus	Series K DRAMA
+ES200041FT	200	sis-global.prod.samsungtv.plus	Series K COMEDIA ROMÁNTICA
 ES2100002BU	200	pingu-rakuten-tv-es.fast.rakuten.tv	Pingu
 ES2100003VE	403	amg01821-amg01821c93-amgplt0006.playout.now3.amagi.tv	Inazuma Eleven
 ES2200001SF	200	d3vdjya9w9bgb3.cloudfront.net	Fireplace Vibes
 ES2200003DA	200	d3rls16x5bahck.cloudfront.net	Runtime Clásicos
-ES2300004XW	200	amg00222-amg00222c4-amgplt0006.playout.now3.amagi.tv	Al Jazeera
+ES2300004XW	403	sis-global.prod.samsungtv.plus	Al Jazeera
 ES2300005G7	200	sis-global.prod.samsungtv.plus	Cine Western
 ES24000028L	200	d1si3n1st4nkgb.cloudfront.net	Ice Pilots
 ES2500001F9	200	sis-global.prod.samsungtv.plus	Cool Summer Channel
@@ -968,6 +980,8 @@ ES3900001QG	200	d3m3qrw3jevegt.cloudfront.net	CJ ENM K-POP
 ES400002P5	200	d20rtuj9lomnbi.cloudfront.net	Cuéntame cómo pasó
 ES4100001XD	200	d2g6h6r2m7uubp.cloudfront.net	Mark Rober TV
 ES4100002WB	200	thriller-rakuten-tv-es.fast.rakuten.tv	Thrillers - Rakuten TV
+ES41000054B	403	sis-global.prod.samsungtv.plus	Christmas Vibes
+ES4100006L1	403	sis-global.prod.samsungtv.plus	Holiday Fireplace Vibes
 ES4200001MR	403	amg00353-amg00353c73-samsung-es-10409.playouts.now.amagi.tv	Moviesphere
 ES42000022E	200	sis-global.prod.samsungtv.plus	Xataka
 ES4300001K6	200	sis-global.prod.samsungtv.plus	Chicas Guapas TV
@@ -1032,7 +1046,7 @@ ESBC39000033J	200	sis-global.prod.samsungtv.plus	El País
 ESBC3900004ED	200	sis-global.prod.samsungtv.plus	Pocoyó
 ESBC400001QQ	200	sis-global.prod.samsungtv.plus	Runtime
 ESBC40000248	200	d1si3n1st4nkgb.cloudfront.net	Action Movie Channel
-ESBC4100001NZ	403	sis-global.prod.samsungtv.plus	La 1
+ESBC4100001NZ	200	sis-global.prod.samsungtv.plus	La 1
 ESBC4100002AG	403	sis-global.prod.samsungtv.plus	La 2
 ESBC4100003WE	403	sis-global.prod.samsungtv.plus	Clan
 ESBC4100004J1	403	sis-global.prod.samsungtv.plus	24H
@@ -1091,7 +1105,7 @@ FR1800005X0	200	sis-global.prod.samsungtv.plus	TV5 Monde Info
 FR1800007VM	200	sis-global.prod.samsungtv.plus	Rainy Day Vibes
 FR1800008DB	200	sis-global.prod.samsungtv.plus	Island Vibes
 FR1800009U0	200	sis-global.prod.samsungtv.plus	Ocean Vibes
-FR1800010TC	200	sis-global.prod.samsungtv.plus	Fall Vibes
+FR1800010TC	200	sis-global.prod.samsungtv.plus	Winter Vibes
 FR19000010J	200	sis-global.prod.samsungtv.plus	Cozy Vibes
 FR1900002I8	200	sis-global.prod.samsungtv.plus	Storm Vibes
 FR2000005YM	200	sis-global.prod.samsungtv.plus	Journal du Golf TV
@@ -1102,7 +1116,7 @@ FR2100003H7	403	amg01821-amg01821c91-amgplt0011.playout.now3.amagi.tv	Inazuma El
 FR2100004D7	403	amg02162-amg02162c5-amgplt0011.playout.now3.amagi.tv	100% Romance
 FR2200002HV	200	d1taupk623zu22.cloudfront.net	Fireplace Vibes
 FR2200004HP	200	sis-global.prod.samsungtv.plus	Masha et Michka
-FR23000013B	200	amg00222-amg00222c4-amgplt0011.playout.now3.amagi.tv	Al Jazeera
+FR23000013B	403	sis-global.prod.samsungtv.plus	Al Jazeera
 FR2400001TP	401	amg00793-amg00793c13-samsung-fr-4053.playouts.now.amagi.tv	Top Gear
 FR2400002YG	200	sis-global.prod.samsungtv.plus	Maya l'abeille
 FR2500001BS	200	sis-global.prod.samsungtv.plus	Cool Summer Channel
@@ -1158,6 +1172,8 @@ FR4000003O1	200	sis-global.prod.samsungtv.plus	RMC Life
 FR400000413	403	amg01821-amg01821c40-samsung-fr-10640.playouts.now.amagi.tv	Mayday: Catastrophe Aérienne
 FR4000005KE	403	amg01796-amg01796c37-amgplt0011.playout.now3.amagi.tv	Skyrock
 FR4100001D0	200	sci-fi-rakuten-tv-fr.fast.rakuten.tv	Sci-Fi - Rakuten TV
+FR410000215	403	sis-global.prod.samsungtv.plus	Christmas Vibes
+FR4100003IU	403	sis-global.prod.samsungtv.plus	Holiday Fireplace Vibes
 FR4200001BN	200	d6n7ne3hzi1p.cloudfront.net	La Maison France 5
 FR42000023H	403	amg00353-amg00353c72-samsung-fr-10408.playouts.now.amagi.tv	Moviesphere
 FR44000015M	403	amg00771-amg00771c5-samsung-fr-11621.playouts.now.amagi.tv	Metal.Rocks
@@ -1214,7 +1230,7 @@ FRBC9000041F	200	cdn-uw2-prod.tsv2.amagi.tv	Trailers
 FRBD11000038N	403	amg02162-newenconnect-amg02162c1-samsung-fr-579.playouts.now.amagi.tv	L'effet papillon
 FRBD15000024B	200	sis-global.prod.samsungtv.plus	Passion Novelas
 FRBD1900005BA	403	amg02393-awpg-amg02393c3-samsung-fr-574.playouts.now.amagi.tv	Les Z'amours
-FRBD1900006NA	403	amg02393-awpg-amg02393c2-samsung-fr-581.playouts.now.amagi.tv	Le meilleur d'Arthur
+FRBD1900006NA	000		Le meilleur d'Arthur
 FRBD1900007PQ	403	amg02393-awpg-amg02393c1-samsung-fr-582.playouts.now.amagi.tv	Qui veut gagner des millions ?
 FRBD19000095S	200	sis-global.prod.samsungtv.plus	Ciné Western
 FRBD190001055	200	d2dbclbbd0dwnj.cloudfront.net	CNN Headlines International
@@ -1263,6 +1279,7 @@ GB1200012BV	200	64ae5f27.wurl.com	Tattoo Fixers
 GB1200013SK	200	7357b44d.wurl.com	The Cube
 GB1200017W3	403	amg00426-amg00426c31-amgplt0002.playout.now3.amagi.tv	Saturday Kitchen
 GB1300001RX	200	d3rqfxpz96i9tp.cloudfront.net	DW
+GB1300002DM	403	amg01796-amg01796c35-amgplt0002.playout.now3.amagi.tv	Yu-Gi-Oh!
 GB1400001E4	403	amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv	CURIOSITY Now
 GB1500003S4	403	amg30656-amg30656c2-amgplt0002.playout.now3.amagi.tv	Golf Life
 GB1500004BF	403	amg30656-amg30656c1-amgplt0002.playout.now3.amagi.tv	Happy Place with Fearne Cotton
@@ -1278,7 +1295,7 @@ GB1800002FA	200	d1l7vcuh4hn9ei.cloudfront.net	8 Out Of 10 Cats
 GB1800010BQ	200	sis-global.prod.samsungtv.plus	Rainy Day Vibes
 GB1800011SF	200	sis-global.prod.samsungtv.plus	Island Vibes
 GB180001295	200	sis-global.prod.samsungtv.plus	Ocean Vibes
-GB1800013A2	200	sis-global.prod.samsungtv.plus	Fall Vibes
+GB1800013A2	200	sis-global.prod.samsungtv.plus	Winter Vibes
 GB1900004ZY	200	sis-global.prod.samsungtv.plus	Cozy Vibes
 GB1900005OD	200	sis-global.prod.samsungtv.plus	Storm Vibes
 GB1900006O6	200	barbie-friends-rakuten-tv-uk.fast.rakuten.tv	Barbie & Friends
@@ -1288,8 +1305,8 @@ GB200000940	403	amg00654-itv-amg00654c4-samsung-gb-8889.playouts.now.amagi.tv	Th
 GB2000010ML	403	amg01935-amg01935c1-amgplt0002.playout.now3.amagi.tv	Tennis+
 GB2000016YM	200	sis-global.prod.samsungtv.plus	Your Sports News
 GB200005LI	200	sis-global.prod.samsungtv.plus	Mythbusters
-GB200093HQ	200	d2omdxda5xe8h1.cloudfront.net	Series K Legacy
-GB20009440	200	d2sycrica7jt57.cloudfront.net	Series K Edge
+GB200093HQ	200	sis-global.prod.samsungtv.plus	Series K Legacy
+GB20009440	200	sis-global.prod.samsungtv.plus	Series K Edge
 GB2100002R7	200	ads.its-newid.net	Genie K-Drama
 GB21000038X	200	ads.its-newid.net	Genie K-Movie
 GB2100004H5	403	amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv	NatureTime
@@ -1300,7 +1317,7 @@ GB2200001N2	200	d21izs34d0y5tl.cloudfront.net	Fireplace Vibes
 GB2200002CC	403	amg24244-amg24244c1-amgplt0002.playout.now3.amagi.tv	GFN Football
 GB22000040Z	200	sis-global.prod.samsungtv.plus	Masha & the Bear
 GB2300002AI	200	d3qecywadovut1.cloudfront.net	Tipping Point
-GB2300005ML	200	amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv	Al Jazeera
+GB2300005ML	403	sis-global.prod.samsungtv.plus	Al Jazeera
 GB2400006I0	200	adf47c43.wurl.com	Tiny House Nation
 GB2400007FA	200	dv8lsrd8fecw9.cloudfront.net	Teletubbies
 GB2400008GK	200	sis-global.prod.samsungtv.plus	Dennis and Gnasher
@@ -1338,6 +1355,7 @@ GB28000063B	200	d1vx4007e1im6x.cloudfront.net	Mayday: Air Disaster
 GB280000829	200	d3qpabg3ktq8j0.cloudfront.net	Poldark
 GB2800010MI	403	amg00654-amg00654c78-amgplt0002.playout.now3.amagi.tv	The Chase
 GB28000118O	403	amg00654-amg00654c79-amgplt0002.playout.now3.amagi.tv	The Voice Global
+GB28000125S	403	amg00654-amg00654c24-amgplt0002.playout.now3.amagi.tv	VICE
 GB29000089Y	200	amg30886-amg30886c2-amgplt0002.playout.now3.amagi.tv	AMC Cupid
 GB2900009S9	200	amg30886-amg30886c3-amgplt0002.playout.now3.amagi.tv	AMC Reality
 GB2900010BJ	200	amg30886-amg30886c1-amgplt0002.playout.now3.amagi.tv	Love After Lockup
@@ -1394,12 +1412,14 @@ GB4000027F	403	amg00654-itv-amg00654c14-samsung-gb-2308.playouts.now.amagi.tv	Th
 GB400003BM	403	amg00861-terncloud-amg00861c10-samsung-gb-2298.playouts.now.amagi.tv	INTRAVEL
 GB4100001E2	200	d1ddvm3xqjvb0d.cloudfront.net	Mark Rober TV
 GB4100003VP	200	thriller-rakuten-tv-uk.fast.rakuten.tv	Thrillers - Rakuten TV
+GB4100004ZK	403	sis-global.prod.samsungtv.plus	Christmas Vibes
+GB4100005G9	403	sis-global.prod.samsungtv.plus	Holiday Fireplace Vibes
 GB4200002K6	200	docpe51mdltl5.cloudfront.net	Pokémon
 GB4200009EC	200	dtegukwwgkrw6.cloudfront.net	Racing TV Play
 GB4200010V1	200	d1r3peyhwf60od.cloudfront.net	Who Wants to be a Millionaire
 GB430000144	403	amg02757-amg02757c5-samsung-gb-5765.playouts.now.amagi.tv	LooLoo Kids
 GB4300003ZT	403	amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv	Most Haunted
-GB4400001OO	200	d2jfgeauab2mj9.cloudfront.net	Series K: Heart
+GB4400001OO	403	sis-global.prod.samsungtv.plus	Series K: Heart
 GB4400002TN	403	amg00771-amg00771c5-samsung-gb-11632.playouts.now.amagi.tv	Metal.Rocks
 GB4500001NQ	200	d2q2a998o9ovwm.cloudfront.net	Letterman TV
 GB4600001W9	200	d1si3n1st4nkgb.cloudfront.net	Hot Ones
@@ -1523,7 +1543,7 @@ GBBD50000320	200	cdn-ue1-prod.tsv2.amagi.tv	Mystery TV
 GBBD500005ZG	200	0a644b20819046a0935afa1cf6debf23.mediatailor.us-east-1.amazonaws.com	Robot Wars by Mech+
 GBBD500007TG	200	29d1a5314ba54571bf69077b7cd1b0fd.mediatailor.us-east-1.amazonaws.com	Grjngo - Western Movies
 GBBD5100001HL	200	d3bxvshzgfq6in.cloudfront.net	SuperToons TV
-GBBD8000016N	200	sis-global.prod.samsungtv.plus	CNN
+GBBD8000016N	200	ds2c506obo7m8.cloudfront.net	CNN
 IN1300001NN	200	sis-global.prod.samsungtv.plus	Cricket Gold
 IN1600001OG	200	sis-global.prod.samsungtv.plus	Pitaara Comedy
 IN1600002IQ	200	sis-global.prod.samsungtv.plus	Divya Bhajan
@@ -1553,6 +1573,7 @@ IN2400002A3	200	d1si3n1st4nkgb.cloudfront.net	Go Wild
 IN24000030L	200	d1si3n1st4nkgb.cloudfront.net	Crime Scene TV
 IN2400004WL	200	d1si3n1st4nkgb.cloudfront.net	Bon Voyage
 IN24000052F	200	d1si3n1st4nkgb.cloudfront.net	Star Central
+IN2400006S3	403	cc-qnhiud5r6m23n.akamaized.net	WION
 IN24000097Q	403	cc-f5yyag2ctmg7z.akamaized.net	Zee News
 IN25000020M	200	sis-global.prod.samsungtv.plus	The Jungle Book
 IN2500003JW	200	sis-global.prod.samsungtv.plus	PowerKids TV
@@ -1569,6 +1590,7 @@ IN300083R1	200	cc-bem7bmz6ukynx.akamaized.net	News State PUN HAR HIM
 IN3000846P	200	cc-ffw4i5fk0c0ox.akamaized.net	News State UP UK
 IN300085JT	200	cc-3f3ko249x4k52.akamaized.net	News State BR JH
 IN300086YL	200	cc-ixomllnw4m7mi.akamaized.net	Fight TV
+IN3000878C	200	cc-0r23aahl8mgbt.akamaized.net	Red Bull TV
 IN3000899C	200	cc-cuqwjso962c54.akamaized.net	Sports Live
 IN30009003	200	cc-a8q0jnl3p75g9.akamaized.net	Dharma Live
 IN300091WU	200	cc-801kiwlpcq9u1.akamaized.net	Sansani Live
@@ -1585,7 +1607,7 @@ IN3600009O8	200	sis-global.prod.samsungtv.plus	Challenge Accepted
 IN3800001ZH	200	sis-global.prod.samsungtv.plus	Aaj Tak HD
 IN3800002VK	200	sis-global.prod.samsungtv.plus	The Lallantop
 IN3800003SV	200	sis-global.prod.samsungtv.plus	TV9 Bharatvarsh
-IN3800004BF	200	cc-w4jus6xfd4bl2.akamaized.net	AajTak
+IN3800004BF	200	cc-d4kim8dx4bbf3.akamaized.net	AajTak
 IN38000050P	200	sis-global.prod.samsungtv.plus	9XM
 IN3800006RD	200	sis-global.prod.samsungtv.plus	CJ ENM K-POP
 IN38000072R	200	sis-global.prod.samsungtv.plus	The Movie Club
@@ -1603,7 +1625,6 @@ IN390002534	200	sis-global.prod.samsungtv.plus	The Try Guys
 IN39000260R	200	sis-global.prod.samsungtv.plus	TheSorryGirls TV
 IN3900027S7	200	sis-global.prod.samsungtv.plus	Aashirwad TV
 IN39000282A	200	sis-global.prod.samsungtv.plus	Thalaivar Hits
-IN39000307N	200	cc-t2mudtkmuz4wb.akamaized.net	B4U Bhojpuri
 IN4000001LP	200	cc-2a4gz0sqmozw5.akamaized.net	India TV News
 IN4000002JA	200	cc-lyf4c0hwzg5dd.akamaized.net	India TV Speed News
 IN4000003V7	200	cc-lxhhahpyy74yp.akamaized.net	TV9 Marathi
@@ -1614,7 +1635,7 @@ IN4000007M9	200	cc-ax7fwp25aou64.akamaized.net	India Daily 24x7
 IN400000830	200	cc-li4s8bou9tokl.akamaized.net	ENT Live
 IN40000100Y	200	sis-global.prod.samsungtv.plus	The Movie Club+2
 IN4000012ML	200	cc-jwd96atz4mxfd.akamaized.net	News State MP CG
-IN400050DR	200	cc-2f2eg1ut72oa6.akamaized.net	GTC News
+IN400050DR	200	cc-mb5vgwv2qqy83.akamaized.net	GTC News
 IN4000517J	200	cc-jyhzblhicxo7z.akamaized.net	Best Action TV
 IN4000526Y	200	cc-76lwq5bs8bd6c.akamaized.net	Heritage+
 IN400053KM	200	cc-n9wx85c9vlleg.akamaized.net	HD Travel
@@ -1627,8 +1648,8 @@ IN400059ZR	200	cc-1m2vxhrbry9j9.akamaized.net	Times Now Navbharat
 IN4000600Q	200	sis-global.prod.samsungtv.plus	Bollygold
 IN400061DB	200	sis-global.prod.samsungtv.plus	NH Tamil Gold
 IN4000625P	200	cc-szrmqvu8zkg16.akamaized.net	Green Gold TV
-IN4000635D	200	cc-uuwmkntadu7xt.akamaized.net	GTC Punjabi
-IN400064VZ	200	cc-m6zq76ijc87jw.akamaized.net	Punjabi Shorts
+IN4000635D	200	cc-l9d9ytdfu3z3b.akamaized.net	GTC Punjabi
+IN400064VZ	200	cc-3qro3mbcwtolj.akamaized.net	Punjabi Shorts
 IN46000011Q	200	sis-global.prod.samsungtv.plus	XXTreme Jobs
 IN460000250	200	sis-global.prod.samsungtv.plus	Wheel World
 IN460000313	200	sis-global.prod.samsungtv.plus	Foodie Hub
@@ -1722,7 +1743,6 @@ INBD400001CP	403	cdn-singapore-5160-prod.tsv2.amagi.tv	Zee 24 Taas
 INBD4000027E	403	cdn-singapore-5160-prod.tsv2.amagi.tv	Zee 24 Kalak
 INBD400003GE	403	cdn-singapore-5160-prod.tsv2.amagi.tv	Zee 24 Ghanta
 INBD400004NS	403	cdn-singapore-5160-prod.tsv2.amagi.tv	Zee Business
-INBD4000058T	403	cdn-singapore-5160-prod.tsv2.amagi.tv	WION
 INBD400010BD	200	cdn-singapore-5160-prod.tsv2.amagi.tv	ABP Asmita
 INBD4700014DU	403	amg00378-mavtv-amg00378c2-samsung-in-2974.playouts.now.amagi.tv	MAVTV Motorsports
 INBD4700015M0	403	amg00416-amg00416c5-samsung-in-3259.playouts.now.amagi.tv	Music India
@@ -1742,7 +1762,7 @@ IT18000033C	200	sis-global.prod.samsungtv.plus	TV5 Monde Info
 IT18000058K	200	sis-global.prod.samsungtv.plus	Rainy Day Vibes
 IT1800006P9	200	sis-global.prod.samsungtv.plus	Island Vibes
 IT18000076Y	200	sis-global.prod.samsungtv.plus	Ocean Vibes
-IT1800008RR	200	sis-global.prod.samsungtv.plus	Fall Vibes
+IT1800008RR	200	sis-global.prod.samsungtv.plus	Winter Vibes
 IT18000098G	200	the-boat-show-ita-it.fast.rakuten.tv	The Boat Show
 IT1900005OP	200	sis-global.prod.samsungtv.plus	Cozy Vibes
 IT1900006GN	200	sis-global.prod.samsungtv.plus	Storm Vibes
@@ -1754,7 +1774,7 @@ IT2100003OJ	200	pingu-rakuten-tv-it.fast.rakuten.tv	Pingu
 IT2200001FW	200	ddyxlqywf7dsc.cloudfront.net	Fireplace Vibes
 IT2200009F9	200	2be9f42f.wurl.com	Per Caso TV
 IT2200011IA	200	sis-global.prod.samsungtv.plus	Masha e Orso
-IT23000034W	200	amg00222-amg00222c4-amgplt0007.playout.now3.amagi.tv	Al Jazeera
+IT23000034W	403	sis-global.prod.samsungtv.plus	Al Jazeera
 IT2400001AE	401	amg00793-amg00793c12-samsung-it-4051.playouts.now.amagi.tv	Top Gear
 IT2500001IF	200	sis-global.prod.samsungtv.plus	Cool Summer Channel
 IT260000131	200	sci-fi-rakuten-tv-it.fast.rakuten.tv	Fantascienza - Rakuten TV
@@ -1808,12 +1828,15 @@ IT3700001R9	200	d1si3n1st4nkgb.cloudfront.net	Forensic Files
 IT3800001XM	200	541203329b1d4b8dacee621a90add2ca.mediatailor.us-east-1.amazonaws.com	Cine Natale
 IT3800003GX	200	ddf4da21875f49698bad2f97280760bf.mediatailor.us-east-1.amazonaws.com	Guardia Costiera
 IT3800005HI	200	a06b1b4d685b4901bf3819b6e898d517.mediatailor.us-east-1.amazonaws.com	Squadra Speciale
+IT38000067J	200	96aaa755.wurl.com	Derrick
 IT38000070T	200	sis-global.prod.samsungtv.plus	Red Bull TV
 IT3900001EN	200	d118hpi73ik9nb.cloudfront.net	Sonic The Hedgehog
 IT39000028R	200	d3d7473calet0c.cloudfront.net	CJ ENM K-POP
 IT3900003FE	403	amg00654-itv-amg00654c29-samsung-it-5491.playouts.now.amagi.tv	Hell's Kitchen
 IT4000061Q	200	dtnuccdmolce1.cloudfront.net	Un medico in famiglia
 IT4000089R	200	sis-global.prod.samsungtv.plus	LBA Classics
+IT4100005WD	403	sis-global.prod.samsungtv.plus	Christmas Vibes
+IT4100006D3	403	sis-global.prod.samsungtv.plus	Holiday Fireplace Vibes
 IT4200001D8	200	d3kx41egz7vop3.cloudfront.net	Golf Television
 IT4500001L4	200	alarm-for-cobra-rakuten-tv-it.fast.rakuten.tv	Squadra Speciale Cobra 11
 IT4600001JQ	200	0f2ff865661c43bca6187f590858af32.mediatailor.us-east-1.amazonaws.com	Soap Latino
@@ -1839,7 +1862,7 @@ IT9000023T	200	b6a278eef7f34e11860a56f954ca5059.mediatailor.us-east-1.amazonaws.
 IT900003FU	403	sis-global.prod.samsungtv.plus	HGTV
 IT900004Y5	403	sis-global.prod.samsungtv.plus	Turbo
 IT9000060Q	403	sis-global.prod.samsungtv.plus	NOVE
-IT900007I0	200	sis-global.prod.samsungtv.plus	Real time
+IT900007I0	403	sis-global.prod.samsungtv.plus	Real time
 IT9000081B	403	sis-global.prod.samsungtv.plus	Giallo
 IT90001094	200	sis-global.prod.samsungtv.plus	Foodnetwork
 IT9000113W	403	sis-global.prod.samsungtv.plus	DMAX
@@ -1939,7 +1962,7 @@ KR2000008LX	200	ads.its-newid.net	야한 사진관
 KR2000009EC	200	ads.its-newid.net	낮에 뜨는 달
 KR2000010K7	200	ads.its-newid.net	나의 해리에게
 KR2000011GA	200	ads.its-newid.net	유어 아너
-KR2000012AI	200	ads.its-newid.net	Genie 어워드 특집
+KR2000012AI	200	ads.its-newid.net	Genie 크리스마스 특집
 KR2200008I8	200	ads.its-newid.net	곽튜브
 KR2400001TI	403	amg00627-amg00627c27-samsung-au-3944.playouts.now.amagi.tv	Mr. Bean
 KR260000274	200	ads.its-newid.net	힙으뜸
@@ -1966,21 +1989,21 @@ KR4500004XC	200	cc-27uo6qh088v11.akamaized.net	SBS HOT CLIP 예능
 KR45000052W	200	cc-ctp689jis2dnq.akamaized.net	KBS HOT CLIP 음악
 KR45000060I	200	cc-clkvi3vyxm33h.akamaized.net	KBS HOT CLIP 예능
 KR4500008DI	200	cc-0o3qqw2a7hb1t.akamaized.net	SBS No.1 뉴스라이브
-KR4600012CR	200	cc-p6jn2jfspt0xw.akamaized.net	KBS 태조 왕건
+KR4600012CR	200	ads.its-newid.net	KBS 태조 왕건
 KR480000234	200	cc-lsy1nloik3va1.akamaized.net	할명수
 KR4800003H0	200	sis-global.prod.samsungtv.plus	MBC 구해줘홈즈
 KR48000047I	200	sis-global.prod.samsungtv.plus	MBC 라디오스타
 KR5000002QW	200	ads.its-newid.net	쯔양
-KR7000023Z	200	cc-cda5phqllafir.akamaized.net	KBS 오월의 청춘
-KR700003L9	200	cc-h5wex8n6k77wl.akamaized.net	KBS 개그콘서트
+KR7000023Z	200	ads.its-newid.net	KBS 오월의 청춘
+KR700003L9	200	ads.its-newid.net	KBS 개그콘서트
 KR7000044K	200	d3khn1u90mfw7c.cloudfront.net	서울경제TV
 KR700006WZ	200	cc-3zgpnedu45hw2.akamaized.net	tvN 언니네 산지직송 전 시즌 이어보기
 KR900001U5	200	ads.its-newid.net	뽀요TV
 KRAH1801500A	200	livestreaming.hyundaihmall.com	현대홈쇼핑
 KRAH2201403A	200	d2qi7qmhorbt6s.cloudfront.net	SAMSUNG UHD
 KRAH4602000A	200	dtvstreaming.hyundaihmall.com	현대홈쇼핑+Shop
-KRBB4200002MM	200	d3ctbhz5tcf42v.cloudfront.net	SBS 런닝맨
-KRBB420000769	200	d2a2z5wd1u31lp.cloudfront.net	SBS TV 동물농장
+KRBB4200002MM	200	ads.its-newid.net	SBS 런닝맨
+KRBB420000769	200	ads.its-newid.net	SBS TV 동물농장
 KRBB5000069BS	200	sis-global.prod.samsungtv.plus	MBC 무한도전
 KRBB5000070U4	200	sis-global.prod.samsungtv.plus	MBC 밤에 피는 꽃
 KRBB50000711L	200	sis-global.prod.samsungtv.plus	MBC 심야괴담회
@@ -2040,9 +2063,9 @@ KRBC4100001LY	200	ads.its-newid.net	채널A 나만 믿고 따라와 도시어부
 KRBC41000021C	200	ads.its-newid.net	K-ASMR
 KRBC4100005N5	200	ads.its-newid.net	채널A 이제 만나러 갑니다
 KRBC4100008Z6	200	ads.its-newid.net	E채널 토요일은 밥이 좋아
-KRBC4400001TZ	200	cc-ti96sp38bb5vq.akamaized.net	KBS 신사와 아가씨
-KRBC4400002AO	200	cc-1si06izt21fag.akamaized.net	KBS 최고다 이순신
-KRBC4400003SD	200	cc-6t71prhkkcyow.akamaized.net	KBS 1박2일 시즌1
+KRBC4400001TZ	200	ads.its-newid.net	KBS 신사와 아가씨
+KRBC4400002AO	200	ads.its-newid.net	KBS 최고다 이순신
+KRBC4400003SD	200	ads.its-newid.net	KBS 1박2일 시즌1
 KRBC4500001A5	200	cc-tv2tyvkmf8099.akamaized.net	tvN 어느날 우리집 현관으로 멸망이 들어왔다 4K
 KRBC4500002Q4	200	cc-t760tuubm5zcm.akamaized.net	tvN 폭군의 셰프
 KRBC4500003W6	200	cc-91iwp4l4a8qj3.akamaized.net	tvN 슬기로운 의사생활 1~2 이어보기
@@ -2080,7 +2103,7 @@ US100000704	403	sis-global.prod.samsungtv.plus	CBS Sports Golazo Network
 US10000092P	200	ipv4.pluto.tv	COPS
 US1000012ML	200	sis-global.prod.samsungtv.plus	UEFA Champions League
 US10000135V	200	sis-global.prod.samsungtv.plus	SMTOWN
-US1000014I6	200	sis-global.prod.samsungtv.plus	MotoAmerica TV
+US1000014I6	403	sis-global.prod.samsungtv.plus	MotoAmerica TV
 US1000015RF	403	sis-global.prod.samsungtv.plus	Grizzy and the Lemmings
 US1000016Q	403	sis-global.prod.samsungtv.plus	The First
 US11000020V	403	sis-global.prod.samsungtv.plus	It’s Anime
@@ -2094,23 +2117,23 @@ US14000030Y	403	sis-global.prod.samsungtv.plus	Rainy Day Vibes
 US1400004HN	200	d38j7eis2huqak.cloudfront.net	WCNC
 US1400007V6	403	sis-global.prod.samsungtv.plus	Island Vibes
 US1400008DW	403	sis-global.prod.samsungtv.plus	Unbeaten Sports Channel
-US1400010S0	403	sis-global.prod.samsungtv.plus	Fall Vibes
+US1400010S0	403	sis-global.prod.samsungtv.plus	Hanukkah Vibes
 US14000119Q	403	sis-global.prod.samsungtv.plus	Beach Bonfire Vibes
 US1400014N9	403	sis-global.prod.samsungtv.plus	Storm Vibes
 US1400019FA	403	sis-global.prod.samsungtv.plus	Scrambled Up
 US1500002I2	403	sis-global.prod.samsungtv.plus	Campfire Vibes
 US15000032I	403	sis-global.prod.samsungtv.plus	ANIME x HIDIVE
 US150000550	403	sis-global.prod.samsungtv.plus	50 Cent Action
-US160000159	403	sis-global.prod.samsungtv.plus	Live PD Presents
+US160000159	200	sis-global.prod.samsungtv.plus	Live PD Presents
 US1600002OK	403	sis-global.prod.samsungtv.plus	Lifetime Movies Love & Drama
 US1600011FY	403	sis-global.prod.samsungtv.plus	Barney and Friends
 US17000164B	403	sis-global.prod.samsungtv.plus	CJ ENM K-Stories
 US1700017NM	200	ads.its-newid.net	K-Drama+
 US17000186W	403	sis-global.prod.samsungtv.plus	CJ ENM K-Food & Travel
-US1700019P7	403	sis-global.prod.samsungtv.plus	CJ ENM K-Novela en Espanol
+US1700019P7	403	sis-global.prod.samsungtv.plus	CJ ENM K-Novelas en Espanol
 US17000208H	200	ads.its-newid.net	BABY SHARK TV
 US170002608	403	sis-global.prod.samsungtv.plus	Mr. Bean Animated
-US1700027JI	403	sis-global.prod.samsungtv.plus	BizaarTV
+US1700027JI	200	sis-global.prod.samsungtv.plus	BizaarTV
 US17000281T	403	sis-global.prod.samsungtv.plus	Donut
 US1700030R0	403	sis-global.prod.samsungtv.plus	The Daily Wire TV
 US1800001D1	403	sis-global.prod.samsungtv.plus	Murder, She Wrote
@@ -2122,26 +2145,26 @@ US18000078A	403	sis-global.prod.samsungtv.plus	Little House on the Prairie
 US1800008PZ	403	sis-global.prod.samsungtv.plus	Bad Girls Club
 US18000096O	403	sis-global.prod.samsungtv.plus	Saved by the Bell
 US1800010NE	403	sis-global.prod.samsungtv.plus	Lassie
-US180001143	403	sis-global.prod.samsungtv.plus	Las Vegas
+US180001143	200	sis-global.prod.samsungtv.plus	Las Vegas
 US1800012MT	403	sis-global.prod.samsungtv.plus	SNL Vault
 US18000133I	200	sis-global.prod.samsungtv.plus	E! Keeping Up
 US1800014CG	403	sis-global.prod.samsungtv.plus	Alfred Hitchcock Presents
 US1800015K5	403	sis-global.prod.samsungtv.plus	National Lampoon
-US18000163F	403	sis-global.prod.samsungtv.plus	Miramax Movie Channel
+US18000163F	200	sis-global.prod.samsungtv.plus	Miramax Movie Channel
 US1800019OC	403	sis-global.prod.samsungtv.plus	Designated Survivor
 US18000206C	403	sis-global.prod.samsungtv.plus	Triton Poker
 US19000017A	403	sis-global.prod.samsungtv.plus	American Ninja Warrior
-US1900002QK	403	sis-global.prod.samsungtv.plus	Universal Monsters
+US1900002QK	200	sis-global.prod.samsungtv.plus	Universal Monsters
 US1900005VB	200	sis-global.prod.samsungtv.plus	Oxygen True Crimes Archive
 US19000072T	403	sis-global.prod.samsungtv.plus	Nashville
 US190000918	403	sis-global.prod.samsungtv.plus	Wanted: Dead or Alive
 US1900010IY	403	sis-global.prod.samsungtv.plus	Celebrity Name Game
-US1900011ZN	200	sis-global.prod.samsungtv.plus	Are We There Yet?
+US1900011ZN	403	sis-global.prod.samsungtv.plus	Are We There Yet?
 US1900012GD	403	sis-global.prod.samsungtv.plus	The Conners
 US1900013Z7	403	sis-global.prod.samsungtv.plus	Wildfire
 US1900014Y2	403	sis-global.prod.samsungtv.plus	Nash Bridges
 US1900015FR	403	sis-global.prod.samsungtv.plus	Anger Management
-US1900021H0	200	sis-global.prod.samsungtv.plus	The Ringer from Spotify
+US1900021H0	403	sis-global.prod.samsungtv.plus	The Ringer from Spotify
 US190002290	403	sis-global.prod.samsungtv.plus	Carwow
 US1900023QQ	403	sis-global.prod.samsungtv.plus	A&E Alaska State Troopers
 US19000247F	200	sis-global.prod.samsungtv.plus	Lifetime Cine Selecto
@@ -2163,23 +2186,23 @@ US2100006EH	403	sis-global.prod.samsungtv.plus	Challenge Accepted
 US2100007V7	403	sis-global.prod.samsungtv.plus	Smosh
 US2100008CW	403	sis-global.prod.samsungtv.plus	TheSorryGirls TV
 US2100010AB	403	sis-global.prod.samsungtv.plus	Brave Wilderness
-US2200001IY	403	sis-global.prod.samsungtv.plus	Curiosity Animales
+US2200001IY	200	sis-global.prod.samsungtv.plus	Curiosity Animales
 US22000020U	403	sis-global.prod.samsungtv.plus	Curiosity Explora
 US2200003ZN	403	sis-global.prod.samsungtv.plus	Curiosity Motores
 US2200004HD	403	sis-global.prod.samsungtv.plus	Angelique
 US2200005Y2	403	sis-global.prod.samsungtv.plus	Canal ViX
 US2200007QG	403	sis-global.prod.samsungtv.plus	Ninja Kidz
-US2300002A6	200	sis-global.prod.samsungtv.plus	Confess by Nosey
+US2300002A6	403	sis-global.prod.samsungtv.plus	Confess by Nosey
 US240000434	403	sis-global.prod.samsungtv.plus	Team Liquid
 US2400013TO	403	sis-global.prod.samsungtv.plus	Business Insider
 US25000063S	403	sis-global.prod.samsungtv.plus	CW Gold
-US25000075Y	200	sis-global.prod.samsungtv.plus	CW FOREVER
+US25000075Y	403	sis-global.prod.samsungtv.plus	CW FOREVER
 US2500008CV	200	sis-global.prod.samsungtv.plus	BET x Tyler Perry Drama
-US2500009PQ	200	sis-global.prod.samsungtv.plus	BET x Tyler Perry Comedy
+US2500009PQ	403	sis-global.prod.samsungtv.plus	BET x Tyler Perry Comedy
 US2600006VY	403	sis-global.prod.samsungtv.plus	One Championship TV
 US2600007WJ	403	sis-global.prod.samsungtv.plus	NFL Channel
 US2600019IC	403	sis-global.prod.samsungtv.plus	Historia
-US26000201N	200	sis-global.prod.samsungtv.plus	Biography: The Icons
+US26000201N	403	sis-global.prod.samsungtv.plus	Biography: The Icons
 US2600021HU	403	sis-global.prod.samsungtv.plus	BuzzFeed Tasty
 US2600022YJ	403	sis-global.prod.samsungtv.plus	BuzzFeed Unsolved
 US2600023WY	403	sis-global.prod.samsungtv.plus	CraftsyTV
@@ -2187,15 +2210,15 @@ US2600024EO	403	sis-global.prod.samsungtv.plus	In Depth with Graham Bensinger
 US2600027AI	403	sis-global.prod.samsungtv.plus	Silent Witness & New Tricks
 US2600028R7	403	sis-global.prod.samsungtv.plus	BBC Travel
 US2700001QY	403	sis-global.prod.samsungtv.plus	FOX Sports
-US270000298	403	sis-global.prod.samsungtv.plus	¿Qué Culpa Tiene Fatmagül?
+US270000298	200	sis-global.prod.samsungtv.plus	¿Qué Culpa Tiene Fatmagül?
 US27000033D	403	sis-global.prod.samsungtv.plus	Novelas Turcas
 US2700004DX	403	sis-global.prod.samsungtv.plus	beIN Sports XTRA ñ
 US270000585	403	sis-global.prod.samsungtv.plus	Hunter x Hunter
 US27000062U	403	sis-global.prod.samsungtv.plus	JoJo's Bizarre Adventure
-US2900004L2	200	sis-global.prod.samsungtv.plus	Luxe Fireplace Vibes
+US2900004L2	403	sis-global.prod.samsungtv.plus	Luxe Fireplace Vibes
 US2900005NW	403	sis-global.prod.samsungtv.plus	Cozy Vibes
 US2900006IV	403	sis-global.prod.samsungtv.plus	Hot Ones
-US2900007HA	403	sis-global.prod.samsungtv.plus	Death Valley Days
+US2900007HA	200	sis-global.prod.samsungtv.plus	Death Valley Days
 US2900008FP	403	sis-global.prod.samsungtv.plus	Mythical 24/7
 US2900010UT	403	sis-global.prod.samsungtv.plus	Bondi Rescue
 US2900011CJ	200	sis-global.prod.samsungtv.plus	My Little Pony
@@ -2219,9 +2242,8 @@ US310000101	403	sis-global.prod.samsungtv.plus	MrBeast
 US3100003QO	403	sis-global.prod.samsungtv.plus	Scare Tactics
 US3200012O8	200	sis-global.prod.samsungtv.plus	Yahoo! Sports Network
 US3300008FX	403	sis-global.prod.samsungtv.plus	The Hill
-US3300010F5	200	sis-global.prod.samsungtv.plus	Ancient Aliens
+US3300010F5	403	sis-global.prod.samsungtv.plus	Ancient Aliens
 US3300011V9	403	sis-global.prod.samsungtv.plus	The First 48
-US33000154M	403	sis-global.prod.samsungtv.plus	Overtime
 US33000171M	403	sis-global.prod.samsungtv.plus	Mayday: Air Disaster
 US3300018IC	403	sis-global.prod.samsungtv.plus	Property Brothers
 US3400001FX	403	sis-global.prod.samsungtv.plus	Dog Whisperer
@@ -2234,6 +2256,7 @@ US350000563	403	sis-global.prod.samsungtv.plus	GET Comedy
 US3500006VF	403	sis-global.prod.samsungtv.plus	America's Got Talent
 US3500007C4	403	sis-global.prod.samsungtv.plus	MotoGP Channel
 US35000201T	403	sis-global.prod.samsungtv.plus	Acorn TV Mysteries
+US3500021O4	403	sis-global.prod.samsungtv.plus	Jimmy Fallon TV
 US3600003R7	403	sis-global.prod.samsungtv.plus	The NBA Channel
 US3600005FR	403	sis-global.prod.samsungtv.plus	Holiday Fireplace Vibes
 US3600006IN	403	sis-global.prod.samsungtv.plus	Christmas Vibes
@@ -2250,7 +2273,7 @@ US3700007E4	403	sis-global.prod.samsungtv.plus	BritBox Mysteries
 US370001124	403	sis-global.prod.samsungtv.plus	Tony Robbins
 US370001793	403	sis-global.prod.samsungtv.plus	Vevo Holiday
 US3800007CR	200	sis-global.prod.samsungtv.plus	WildEarth
-US38000108V	403	sis-global.prod.samsungtv.plus	Movie Hub Action West
+US38000108V	200	sis-global.prod.samsungtv.plus	Movie Hub Action West
 US39000038W	403	sis-global.prod.samsungtv.plus	CJ ENM K-POP
 US3900006GL	403	sis-global.prod.samsungtv.plus	Dr. Phil Envoy
 US3900007ZW	403	sis-global.prod.samsungtv.plus	Team USA TV
@@ -2273,7 +2296,7 @@ US400006304	403	sis-global.prod.samsungtv.plus	BuzzFeed Celeb
 US4000064JE	403	sis-global.prod.samsungtv.plus	40 y 20
 US400006630	403	sis-global.prod.samsungtv.plus	Vevo Country Rewind
 US40000683A	403	sis-global.prod.samsungtv.plus	La Fea Mas Bella
-US4000069ML	200	dsjun3u7vuqqs.cloudfront.net	Una Familia de Diez
+US4000069ML	403	sis-global.prod.samsungtv.plus	Una Familia de Diez
 US400221W2	200	sis-global.prod.samsungtv.plus	Scripps Sports Network
 US4100001KP	403	sis-global.prod.samsungtv.plus	Women's Sports Network
 US410000230	403	sis-global.prod.samsungtv.plus	BYUtv
@@ -2282,16 +2305,16 @@ US41000060J	403	sis-global.prod.samsungtv.plus	WAPA+
 US4100025G5	403	sis-global.prod.samsungtv.plus	Peppa Pig & Friends
 US4100028ZF	403	sis-global.prod.samsungtv.plus	According to Jim
 US4100029G5	403	sis-global.prod.samsungtv.plus	Felicity
-US4100030YU	200	sis-global.prod.samsungtv.plus	To Catch a Smuggler
+US4100030YU	403	sis-global.prod.samsungtv.plus	To Catch a Smuggler
 US4100031FK	403	sis-global.prod.samsungtv.plus	The Incredible Dr. Pol
-US4100032W9	403	sis-global.prod.samsungtv.plus	MiLB
+US4100032W9	200	sis-global.prod.samsungtv.plus	MiLB
 US4100033DZ	403	sis-global.prod.samsungtv.plus	Life Below Zero
 US4100034UO	403	sis-global.prod.samsungtv.plus	Wicked Tuna
 US4100035CD	403	sis-global.prod.samsungtv.plus	Locked Up Abroad
 US4100038R9	403	sis-global.prod.samsungtv.plus	AFV with Alfonso Ribeiro
 US4100039PO	200	d1mp1kdk5zi1ie.cloudfront.net	America’s Funniest Home Videos
 US4200004KK	403	sis-global.prod.samsungtv.plus	Ghost Stories
-US4300002FK	200	sis-global.prod.samsungtv.plus	Series K Heart
+US4300002FK	403	sis-global.prod.samsungtv.plus	Series K Heart
 US4400001PL	403	sis-global.prod.samsungtv.plus	Game & Fish TV
 US44000027B	403	sis-global.prod.samsungtv.plus	Grjngo
 US4400006IX	200	sis-global.prod.samsungtv.plus	Series K Edge
@@ -2300,8 +2323,8 @@ US4500001DM	403	sis-global.prod.samsungtv.plus	RIG TV
 US4500002UB	200	sis-global.prod.samsungtv.plus	Mattel Jr.
 US4500003B0	403	sis-global.prod.samsungtv.plus	Wild West TV
 US4500004SQ	403	sis-global.prod.samsungtv.plus	Mystery Science Theater 3000
-US4500005Z1	403	sis-global.prod.samsungtv.plus	Roku Sports Channel
-US4500009VV	200	sis-global.prod.samsungtv.plus	BBC Comedy
+US4500005Z1	200	sis-global.prod.samsungtv.plus	Roku Sports Channel
+US4500009VV	403	sis-global.prod.samsungtv.plus	BBC Comedy
 US4500010B0	403	sis-global.prod.samsungtv.plus	Emeril Lagasse Channel
 US4500011SP	403	sis-global.prod.samsungtv.plus	The Martha Stewart Channel
 US4600005ST	403	sis-global.prod.samsungtv.plus	CG MMA En Español
@@ -2319,7 +2342,7 @@ US4700006XL	403	sis-global.prod.samsungtv.plus	Stingray Jukebox Oldies
 US4700007GV	403	sis-global.prod.samsungtv.plus	Stingray Soft Hits
 US47000287B	403	sis-global.prod.samsungtv.plus	Rachael Ray Presents
 US4700029QM	403	sis-global.prod.samsungtv.plus	Gotham Comedy Live
-US4700030X8	403	sis-global.prod.samsungtv.plus	Untold Stories of the ER
+US4700030X8	200	sis-global.prod.samsungtv.plus	Untold Stories of the ER
 US4800001W5	403	sis-global.prod.samsungtv.plus	ABC 20/20
 US490000330	403	sis-global.prod.samsungtv.plus	Family Feud Classic
 US4900004KP	403	sis-global.prod.samsungtv.plus	Amazon Live
@@ -2344,7 +2367,7 @@ US8000024G	403	sis-global.prod.samsungtv.plus	OUTflix Movies
 US800014B2	403	sis-global.prod.samsungtv.plus	Z Nation
 US800015QA	403	sis-global.prod.samsungtv.plus	Telemundo Deportes Ahora
 US900001CX	403	sis-global.prod.samsungtv.plus	Universe: Mysteries Solved
-US900002IH	403	sis-global.prod.samsungtv.plus	Dog the Bounty Hunter
+US900002IH	200	sis-global.prod.samsungtv.plus	Dog the Bounty Hunter
 US9000032J	403	sis-global.prod.samsungtv.plus	Blippi
 US900059YT	403	sis-global.prod.samsungtv.plus	A&E Live PD: Greatest Shifts
 USAJ17000014C	403	sis-global.prod.samsungtv.plus	The Asylum
@@ -2355,14 +2378,14 @@ USAJ2200020N4	403	sis-global.prod.samsungtv.plus	Estrella News
 USAJ2200023Z0	403	sis-global.prod.samsungtv.plus	fubo Sports Network
 USAJ26000015Y	200	ipv4.pluto.tv	Supernatural Drama
 USAJ26000054W	200	ipv4.pluto.tv	Paramount Movie Channel
-USAJ3000002OC	200	sis-global.prod.samsungtv.plus	Dramon
+USAJ3000002OC	403	sis-global.prod.samsungtv.plus	Dramon
 USAJ30000039U	200	ed26e7d0159f4266a552c44f68472edc.mediatailor.us-east-1.amazonaws.com	Dry Bar Comedy
 USAJ30000041W	403	sis-global.prod.samsungtv.plus	Bloomberg Originals
 USAJ3000006X5	403	sis-global.prod.samsungtv.plus	Home.Made.Nation
 USAJ3000007MT	200	995059ba59a44c949b7b00ce255a4861.mediatailor.us-east-1.amazonaws.com	Maverick Black Cinema
 USAJ30000122O	200	sis-global.prod.samsungtv.plus	NEW KMOVIES
 USAJ3000013FJ	200	d3sp12rkfenklh.cloudfront.net	NEW KPOP
-USAJ30000148W	403	sis-global.prod.samsungtv.plus	CINEVAULT
+USAJ30000148W	200	sis-global.prod.samsungtv.plus	CINEVAULT
 USAJ34000022E	403	sis-global.prod.samsungtv.plus	Nosey
 USAJ340000677	403	sis-global.prod.samsungtv.plus	MagellanTV Wildest
 USAJ3400011A8	403	sis-global.prod.samsungtv.plus	Bloomberg TV+
@@ -2394,7 +2417,7 @@ USBA1600001XM	403	sis-global.prod.samsungtv.plus	Always Funny Videos
 USBA2000001BR	403	sis-global.prod.samsungtv.plus	Baywatch
 USBA2300001S8	200	sis-global.prod.samsungtv.plus	The LEGO Channel
 USBA3000041ZP	200	sis-global.prod.samsungtv.plus	Movie Hub
-USBA3000042O6	403	sis-global.prod.samsungtv.plus	Kitchen Nightmares
+USBA3000042O6	200	sis-global.prod.samsungtv.plus	Kitchen Nightmares
 USBA3000043LH	403	sis-global.prod.samsungtv.plus	Samsung Wild Life
 USBA3000044BJ	403	sis-global.prod.samsungtv.plus	Lucky Dog
 USBA300004TE	200	ipv4.pluto.tv	Dallas Cowboys Cheer
@@ -2406,12 +2429,12 @@ USBA300017PK	200	ipv4.pluto.tv	Pluto TV Fantastic
 USBA300019WF	400	cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv	TV Land Sitcoms
 USBA300020WC	200	ipv4.pluto.tv	Love & Hip Hop
 USBA30002142	200	cdn-ue1-prod.tsv2.amagi.tv	TYT Network
-USBA300022JX	403	cdn-ue1-prod.tsv2.amagi.tv	INFAST
+USBA300022JX	403	cdn-ue1-prod.tsv2.amagi.tv	IRONBOAR
 USBA300023G8	403	cdn-uw2-prod.tsv2.amagi.tv	InWonder
 USBA300024TN	403	sis-global.prod.samsungtv.plus	LiveNOW from FOX
 USBA300028QU	403	sis-global.prod.samsungtv.plus	NEWSMAX2
 USBA300031OT	200	cdn-ue1-prod.tsv2.amagi.tv	SportsGrid
-USBA300032J7	403	sis-global.prod.samsungtv.plus	FOX SOUL
+USBA300032J7	200	sis-global.prod.samsungtv.plus	FOX SOUL
 USBA300034DB	200	cdn-ue1-prod.tsv2.amagi.tv	Pac-12 Channel
 USBA300035FV	403	sis-global.prod.samsungtv.plus	Circle
 USBA300040WR	403	sis-global.prod.samsungtv.plus	Estrella TV
@@ -2446,15 +2469,15 @@ USBB3200001MG	200	sis-global.prod.samsungtv.plus	REELZ Famous & Infamous
 USBB320000397	403	sis-global.prod.samsungtv.plus	21 Jump Street
 USBB3200004X3	403	sis-global.prod.samsungtv.plus	Dr. G: Medical Examiner
 USBB320000647	403	sis-global.prod.samsungtv.plus	XITE 80s Flashback
-USBB3200007AK	200	sis-global.prod.samsungtv.plus	XITE 90s Throwback
-USBB3200015M8	200	sis-global.prod.samsungtv.plus	CINEVAULT: Classics
+USBB3200007AK	403	sis-global.prod.samsungtv.plus	XITE 90s Throwback
+USBB3200015M8	403	sis-global.prod.samsungtv.plus	CINEVAULT: Classics
 USBB3200016HO	403	sis-global.prod.samsungtv.plus	Telemundo Al Día
 USBB3200017MY	403	sis-global.prod.samsungtv.plus	Forensic Files
 USBB3200018Q6	403	sis-global.prod.samsungtv.plus	Unsolved Mysteries
 USBB32000196O	403	sis-global.prod.samsungtv.plus	FilmRise Western
 USBB3200024V5	403	sis-global.prod.samsungtv.plus	Million Dollar Listing Vault
 USBB32000251N	403	sis-global.prod.samsungtv.plus	TODAY All Day
-USBB3200030CG	200	sis-global.prod.samsungtv.plus	Universal Movies
+USBB3200030CG	403	sis-global.prod.samsungtv.plus	Universal Movies
 USBB3500001O6	200	ipv4.pluto.tv	The Challenge
 USBB3500002FL	400	cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv	TV Land Drama
 USBB3500003D6	200	ipv4.pluto.tv	Family Ties
@@ -2471,18 +2494,17 @@ USBB4400018LR	403	sis-global.prod.samsungtv.plus	Wipeout Xtra
 USBB440002055	403	sis-global.prod.samsungtv.plus	Waypoint TV
 USBB4800005VO	200	dai.google.com	CBS Sports HQ
 USBB52000022Q	403	sis-global.prod.samsungtv.plus	Sky News
-USBB5200007BY	403	sis-global.prod.samsungtv.plus	Dateline 24/7
+USBB5200007BY	200	sis-global.prod.samsungtv.plus	Dateline 24/7
 USBB5200019FO	403	sis-global.prod.samsungtv.plus	Lifetime Holiday Movie Favorites
 USBB5200020Z0	403	sis-global.prod.samsungtv.plus	Ax Men
 USBB520002173	403	sis-global.prod.samsungtv.plus	Ice Road Truckers
 USBB5200022PY	403	sis-global.prod.samsungtv.plus	Crimes Cults Killers
-USBB52000236D	200	sis-global.prod.samsungtv.plus	Crime ThrillHer
+USBB52000236D	403	sis-global.prod.samsungtv.plus	Crime ThrillHer
 USBB52000246M	403	sis-global.prod.samsungtv.plus	Deal Zone
 USBB5200025DO	403	sis-global.prod.samsungtv.plus	Modern Marvels Presented by History
 USBB520002604	403	sis-global.prod.samsungtv.plus	Perform
-USBB5200027Z5	403	sis-global.prod.samsungtv.plus	Torque
+USBB5200027Z5	200	sis-global.prod.samsungtv.plus	Torque
 USBB5200028MM	403	sis-global.prod.samsungtv.plus	Mysteries Xplored
-USBB800001O7	200	d1l4qxz5lz9v2h.cloudfront.net	PBS Digital Studios
 USBC1000002NP	403	sis-global.prod.samsungtv.plus	World’s Most Evil Killers
 USBC1000004G8	403	sis-global.prod.samsungtv.plus	Shades of Black
 USBC100000630	403	sis-global.prod.samsungtv.plus	Alien Nation by DUST
@@ -2496,17 +2518,17 @@ USBC1300009VM	403	sis-global.prod.samsungtv.plus	LOL! Network
 USBC1300012VK	403	sis-global.prod.samsungtv.plus	Fear Zone
 USBC2100008DP	403	sis-global.prod.samsungtv.plus	Xplore
 USBC2100009GT	403	sis-global.prod.samsungtv.plus	The Jack Hanna Channel
-USBC2100010OS	200	sis-global.prod.samsungtv.plus	ViX JaJaJa
+USBC2100010OS	403	sis-global.prod.samsungtv.plus	ViX JaJaJa
 USBC2100011WI	403	sis-global.prod.samsungtv.plus	ViX Villanos de Novela
-USBC2100012EJ	200	sis-global.prod.samsungtv.plus	ViX Grandes Parejas
+USBC2100012EJ	403	sis-global.prod.samsungtv.plus	ViX Grandes Parejas
 USBC21000142T	200	sis-global.prod.samsungtv.plus	Home Refresh
 USBC24000134A	403	sis-global.prod.samsungtv.plus	Midsomer Murders
-USBC24000145I	200	sis-global.prod.samsungtv.plus	Estrella Games
+USBC24000145I	403	sis-global.prod.samsungtv.plus	Estrella Games
 USBC2400015DO	403	sis-global.prod.samsungtv.plus	Hollywire
 USBC240001823	200	sis-global.prod.samsungtv.plus	Brat TV
 USBC2400019EF	403	sis-global.prod.samsungtv.plus	ZooMoo
 USBC24000213P	403	sis-global.prod.samsungtv.plus	Grit Xtra
-USBC24000223S	403	sis-global.prod.samsungtv.plus	ION Mystery
+USBC24000223S	200	sis-global.prod.samsungtv.plus	ION Mystery
 USBC2400024FN	403	sis-global.prod.samsungtv.plus	Rovr Pets
 USBC2400027NG	403	sis-global.prod.samsungtv.plus	Top Gear
 USBC3200001S5	200	d16xlk626t29pt.cloudfront.net	WN Charlotte
@@ -2532,12 +2554,12 @@ USBC4400002GF	403	sis-global.prod.samsungtv.plus	Duck Dynasty
 USBC4400003OU	403	sis-global.prod.samsungtv.plus	CBC News
 USBC4400004KK	403	sis-global.prod.samsungtv.plus	Just for Laughs GAGS
 USBC4400005HY	403	sis-global.prod.samsungtv.plus	Localish
-USBC4400006BR	200	sis-global.prod.samsungtv.plus	Haunt TV
+USBC4400006BR	403	sis-global.prod.samsungtv.plus	Haunt TV
 USBC44000072I	403	sis-global.prod.samsungtv.plus	HappyKids
-USBC44000087O	403	sis-global.prod.samsungtv.plus	Supermarket Sweep
+USBC44000087O	200	sis-global.prod.samsungtv.plus	Supermarket Sweep
 USBC4400012QS	403	sis-global.prod.samsungtv.plus	Strawberry Shortcake
 USBC4400016CL	403	sis-global.prod.samsungtv.plus	Jamie Oliver
-USBC44000226R	200	sis-global.prod.samsungtv.plus	Bon Appétit
+USBC44000226R	403	sis-global.prod.samsungtv.plus	Bon Appétit
 USBC450000130	200	ipv4.pluto.tv	BET Pluto TV
 USBC600001QL	403	sis-global.prod.samsungtv.plus	T2
 USBC6000108Z	403	sis-global.prod.samsungtv.plus	BBC Food
@@ -2546,7 +2568,7 @@ USBC600018CF	200	sis-global.prod.samsungtv.plus	Antiques Roadshow UK
 USBC6000219D	403	sis-global.prod.samsungtv.plus	Operation Repo
 USBC6000225M	403	sis-global.prod.samsungtv.plus	ElectricNOW
 USBD1200002PM	403	sis-global.prod.samsungtv.plus	get TV
-USBD12000038K	403	sis-global.prod.samsungtv.plus	Portlandia
+USBD12000038K	200	sis-global.prod.samsungtv.plus	Portlandia
 USBD1200004NS	403	sis-global.prod.samsungtv.plus	The Walking Dead Universe
 USBD1200005XR	403	sis-global.prod.samsungtv.plus	All Weddings We TV
 USBD12000061R	403	sis-global.prod.samsungtv.plus	All Reality We TV
@@ -2556,7 +2578,7 @@ USBD12000153A	403	sis-global.prod.samsungtv.plus	pocket.watch Game-On
 USBD120001614	403	sis-global.prod.samsungtv.plus	Conan O'Brien TV
 USBD12000183X	403	sis-global.prod.samsungtv.plus	Billiard TV
 USBD1200020Y4	403	sis-global.prod.samsungtv.plus	Field & Stream
-USBD1200021JM	403	sis-global.prod.samsungtv.plus	Shout! TV
+USBD1200021JM	200	sis-global.prod.samsungtv.plus	Shout! TV
 USBD1200022S1	200	sis-global.prod.samsungtv.plus	The Design Network
 USBD12000239N	403	sis-global.prod.samsungtv.plus	Ryan and Friends
 USBD120002431	403	sis-global.prod.samsungtv.plus	Vevo 2010s
@@ -2574,7 +2596,7 @@ USBD1700014QU	403	sis-global.prod.samsungtv.plus	N+ Univision 24/7
 USBD1700016X9	403	sis-global.prod.samsungtv.plus	ViX Deportes 24/7
 USBD17000172A	403	sis-global.prod.samsungtv.plus	Las 3 Marías
 USBD1700018II	403	sis-global.prod.samsungtv.plus	Rebelde
-USBD1700019RN	403	sis-global.prod.samsungtv.plus	RACER Select
+USBD1700019RN	200	sis-global.prod.samsungtv.plus	RACER Select
 USBD2500012DH	403	sis-global.prod.samsungtv.plus	Ebony TV by Lionsgate
 USBD25000138Y	403	sis-global.prod.samsungtv.plus	At Home with Family Handyman
 USBD25000161U	403	sis-global.prod.samsungtv.plus	ACC Digital Network
@@ -2586,20 +2608,20 @@ USBD2700004ME	403	sis-global.prod.samsungtv.plus	Como Dice el Dicho
 USBD2700005KL	403	sis-global.prod.samsungtv.plus	Cine de Oro
 USBD2700013UK	403	sis-global.prod.samsungtv.plus	Swamp People
 USBD2700014QW	403	sis-global.prod.samsungtv.plus	Forged In Fire
-USBD27000156I	200	sis-global.prod.samsungtv.plus	Alone By History
-USBD270001633	403	sis-global.prod.samsungtv.plus	Hallmark Holiday Favorites
-USBD300002TU	403	sis-global.prod.samsungtv.plus	ION
-USBD300003LK	200	sis-global.prod.samsungtv.plus	ION Plus
+USBD27000156I	403	sis-global.prod.samsungtv.plus	Alone By History
+USBD270001633	200	sis-global.prod.samsungtv.plus	Hallmark Holiday Favorites
+USBD300002TU	200	sis-global.prod.samsungtv.plus	ION
+USBD300003LK	403	sis-global.prod.samsungtv.plus	ION Plus
 USBD300006A6	403	sis-global.prod.samsungtv.plus	Divorce Court
-USBD3000073N	403	sis-global.prod.samsungtv.plus	Scripps News
+USBD3000073N	200	sis-global.prod.samsungtv.plus	Scripps News
 USBD300008G1	403	sis-global.prod.samsungtv.plus	Bounce XL
 USBD300011KQ	403	sis-global.prod.samsungtv.plus	Vevo '70s
 USBD300012YC	403	sis-global.prod.samsungtv.plus	Vevo '80s
 USBD3000133M	403	sis-global.prod.samsungtv.plus	Vevo '90s
 USBD3000145P	403	sis-global.prod.samsungtv.plus	Vevo Rock
-USBD300021B8	403	sis-global.prod.samsungtv.plus	MSG SportsZone
+USBD300021B8	200	sis-global.prod.samsungtv.plus	MSG SportsZone
 USBD300022FH	403	sis-global.prod.samsungtv.plus	ALLBLK Gems
-USBD3300004RH	403	sis-global.prod.samsungtv.plus	XITE Hits
+USBD3300004RH	200	sis-global.prod.samsungtv.plus	XITE Hits
 USBD3300006O3	403	sis-global.prod.samsungtv.plus	XITE Country Today
 USBD3300007PB	403	sis-global.prod.samsungtv.plus	XITE Nuevo Latino
 USBD330000948	403	sis-global.prod.samsungtv.plus	XITE R&B Classic Jams
@@ -2610,10 +2632,10 @@ USBD3300013KV	403	sis-global.prod.samsungtv.plus	Sensical Jr
 USBD3300015BY	403	sis-global.prod.samsungtv.plus	Rainbow Ruby
 USBD3300016AK	403	sis-global.prod.samsungtv.plus	Rev and Roll
 USBD3300017XB	403	sis-global.prod.samsungtv.plus	Sensical Makers
-USBD33000180S	200	sis-global.prod.samsungtv.plus	Slugterra
+USBD33000180S	403	sis-global.prod.samsungtv.plus	Slugterra
 USBD3300019OU	403	sis-global.prod.samsungtv.plus	All Babies Channel
 USBD3300020PM	403	sis-global.prod.samsungtv.plus	Sonic The Hedgehog
-USBD3300021KV	200	sis-global.prod.samsungtv.plus	Stingray Hot Country
+USBD3300021KV	200	sis-global.prod.samsungtv.plus	Stingray Hot Country Christmas
 USBD3300022QK	200	sis-global.prod.samsungtv.plus	Stingray Remember the 80s
 USBD3500008IJ	200	sis-global.prod.samsungtv.plus	Stingray Flashback 70s
 USBD3500009Y3	200	sis-global.prod.samsungtv.plus	Stingray Today's Latin Pop
@@ -2627,7 +2649,7 @@ USBD3500016NH	200	sis-global.prod.samsungtv.plus	Stingray Today's K-Pop
 USBD3500017CE	200	sis-global.prod.samsungtv.plus	Stingray Romance Latino
 USBD35000180U	200	sis-global.prod.samsungtv.plus	Stingray Classic Rock
 USBD3500022DN	200	sis-global.prod.samsungtv.plus	Stingray Greatest Holiday Hits
-USBD350002338	200	sis-global.prod.samsungtv.plus	Baby Einstein
+USBD350002338	403	sis-global.prod.samsungtv.plus	Baby Einstein
 USBD3500024YB	403	sis-global.prod.samsungtv.plus	Qello Concerts by Stingray
 USBD3500025GS	200	sis-global.prod.samsungtv.plus	Stingray DJAZZ
 USBD350002623	403	sis-global.prod.samsungtv.plus	Stingray Classica
@@ -2638,7 +2660,7 @@ USBD3500033U0	403	sis-global.prod.samsungtv.plus	Movie Hub Romance
 USBD3500036HP	200	sis-global.prod.samsungtv.plus	Movie Hub West
 USBD3500038R6	403	sis-global.prod.samsungtv.plus	Stingray Holidayscapes
 USBD350003932	403	sis-global.prod.samsungtv.plus	XITE Celebrates
-USBD3500040WX	403	sis-global.prod.samsungtv.plus	Intervention by A&E
+USBD3500040WX	200	sis-global.prod.samsungtv.plus	Intervention by A&E
 USBD3500041ZF	403	sis-global.prod.samsungtv.plus	American Pickers by History
 USBD35000428O	403	sis-global.prod.samsungtv.plus	History 365
 USBD42000073E	200	sis-global.prod.samsungtv.plus	60 Days In by A&E
@@ -2653,16 +2675,16 @@ USBD490000209	200	sis-global.prod.samsungtv.plus	Barbie and Friends
 USBD50000048H	403	sis-global.prod.samsungtv.plus	Caillou
 USBD7000017L	403	sis-global.prod.samsungtv.plus	AMC en Español
 USBD70000213	403	sis-global.prod.samsungtv.plus	TMZ
-USBD700003L7	403	sis-global.prod.samsungtv.plus	FOX Weather
+USBD700003L7	200	sis-global.prod.samsungtv.plus	FOX Weather
 USBD70000412	403	sis-global.prod.samsungtv.plus	4UV
 USBD700010XU	403	sis-global.prod.samsungtv.plus	Degrassi
 USBD700011RE	200	sis-global.prod.samsungtv.plus	Gravitas Movies
 USBD700012OA	403	sis-global.prod.samsungtv.plus	The Bob Ross Channel
 USBD700013BW	403	sis-global.prod.samsungtv.plus	DraftKings Network
 USBD7000145C	403	sis-global.prod.samsungtv.plus	Comedy Dynamics
-USBD700015LK	200	sis-global.prod.samsungtv.plus	Midnight Pulp
+USBD700015LK	403	sis-global.prod.samsungtv.plus	Midnight Pulp
 USBD700016JY	403	sis-global.prod.samsungtv.plus	Dove Channel
-USBD700017WC	403	sis-global.prod.samsungtv.plus	Tastemade Travel
+USBD700017WC	200	sis-global.prod.samsungtv.plus	Tastemade Travel
 USBD7000189R	403	sis-global.prod.samsungtv.plus	Tastemade
 USBD700021WG	403	sis-global.prod.samsungtv.plus	BUZZR
-USBD700022M5	403	sis-global.prod.samsungtv.plus	Homeful
+USBD700022M5	200	sis-global.prod.samsungtv.plus	Homeful
