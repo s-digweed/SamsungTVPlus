@@ -1,4 +1,4 @@
-Samsung TV Plus VPN-free swaps (2026-12-08 09:30 UTC)
+Samsung TV Plus VPN-free swaps (2026-12-08 10:00 UTC)
 Channels: 2690   geo-blocked (per geo_census.tsv): 966   swapped to a VPN-free copy: 311   still need VPN: 655 (145 of them kept at Samsung quality instead of a softer copy)
 By source: Plex 263, Roku 48
 
